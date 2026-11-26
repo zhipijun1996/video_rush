@@ -1,0 +1,192 @@
+{
+  "episode": "ep017",
+  "public_episode": "ep16",
+  "production_code": "a942c78cebb2d7676737b505fdbb8a3c27a01cfc",
+  "local": {
+    "duration": 212.6,
+    "movie_sha256": "4a8da6400fdae4b40786a519997700929cd7a2fba0ba95b128689f8f92cfe0a9",
+    "movie_bytes": 35536802,
+    "phone": {
+      "master_sha256": "4a8da6400fdae4b40786a519997700929cd7a2fba0ba95b128689f8f92cfe0a9",
+      "preview_sha256": "7c2571fce4a597e122e46d187a89e4378947080a97687b3498c9a5ae31542172",
+      "bytes": 11498375,
+      "duration": "212.600000",
+      "full_decode": true,
+      "audio_mode": "master AAC packets copied",
+      "edition": "complete 720p phone preview; same edit and master soundtrack"
+    },
+    "identical_master_phone_aac_packets": true,
+    "all_ten_stages_complete": true,
+    "technical_pass": true,
+    "content_structural_pass": true,
+    "animated_diagrams": 12,
+    "all_delivered_hashes_verified": true,
+    "narration_mix_alignment": [
+      {
+        "shot": "s01",
+        "correlation": 0.9934984438345139,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s02",
+        "correlation": 0.9961548763122918,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s03",
+        "correlation": 0.9916399951200697,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s04",
+        "correlation": 0.9935591736192757,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s05",
+        "correlation": 0.997898664759878,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s06",
+        "correlation": 0.9960442293924758,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s07",
+        "correlation": 0.9966545246736187,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s08",
+        "correlation": 0.9957963127943674,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s09",
+        "correlation": 0.9942291350045132,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s10",
+        "correlation": 0.9909809172486734,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s11",
+        "correlation": 0.9902967729077652,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s12",
+        "correlation": 0.9939952790952077,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s13",
+        "correlation": 0.9963624851180299,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s14",
+        "correlation": 0.997285730491734,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s15",
+        "correlation": 0.9940859078438669,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s16",
+        "correlation": 0.9975900570658244,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      },
+      {
+        "shot": "s17",
+        "correlation": 0.9954213804525752,
+        "offset_ms": -5.0,
+        "within_one_frame": true
+      }
+    ]
+  },
+  "tests": {
+    "passed": 128,
+    "skipped": 1,
+    "log": "build/ep017-tests.log"
+  },
+  "review": {
+    "sampled_frames": "Gameplay, feedback, world/route, open-gate pose and status sampled. Complete listening and user aesthetic review pending.",
+    "human_listening": "pending",
+    "aesthetic_acceptance": "unverified",
+    "bilibili": "not_uploaded"
+  },
+  "hosted": {
+    "status": "success",
+    "run_id": 45868124676,
+    "run_url": "https://github.com/zhipijun1996/video_rush/actions/runs/45868124676",
+    "production_commit": "a942c78cebb2d7676737b505fdbb8a3c27a01cfc",
+    "receipt": {
+      "master_sha256": "974c81c851e7b9f7cafe83bb2bd9102f55aee1f91860161f59e4769edd4b91cc",
+      "preview_sha256": "ade9078515069dab456e3f5231f8910de6725090c127339036520bed847115f3",
+      "bytes": 11505319,
+      "duration": "212.600000",
+      "full_decode": true,
+      "audio_mode": "master AAC packets copied",
+      "edition": "complete 720p phone preview; same edit and master soundtrack"
+    },
+    "downloaded_artifacts": [
+      {
+        "id": 15141516738,
+        "name": "ep16-phone-movie-only",
+        "zip_sha256": "a92881dee45475cb5e95b55a11d0b1710307fca9732a40c2140d02359ce94f18"
+      },
+      {
+        "id": 15141656560,
+        "name": "ep16-1080p-movie-only",
+        "zip_sha256": "7ec41eb0e95be0043faeab8c88d9bd4b6cf04f955935c0e36eb56ac3c1cf2e0a"
+      },
+      {
+        "id": 15141990953,
+        "name": "ep16-cover-and-posting",
+        "zip_sha256": "aae580840eae6c915c22f11eb80eddb699f85ff16d89be0ed6efbe8e9552ad3d"
+      }
+    ],
+    "zip_hashes_match_api_digests": true,
+    "master_and_phone_decode": true,
+    "master_phone_audio_packets_identical": true,
+    "cover_and_posting_match_authored_local": true,
+    "independent_download_audio_metrics": {
+      "decoded_samples": 3401387,
+      "peak": 0.690277099609375,
+      "rms": 0.09353117939069065,
+      "clipped_fraction": 0.0,
+      "audible_signal": true,
+      "speech_identity": "TTS backend receipt; not independently verified by ASR/human"
+    },
+    "full_evidence_artifact": {
+      "id": 15141441838,
+      "bytes": 582822938,
+      "sha256": "1d1d10c0866ebff35cbffad795e4eec7c4e0b368088f3370acfe4a57a7bf9b45",
+      "download_status": "not_downloaded: native connector rejects artifacts above 536870912 bytes. The three small deliverables were downloaded and independently hash/decode checked; do not claim a local verification of the entire hosted evidence archive."
+    },
+    "expiry_utc": "2026-12-10 17:34 UTC",
+    "bilibili": "not_uploaded"
+  }
+}
