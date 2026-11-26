@@ -2013,5 +2013,27 @@
       "truth_status": "draft_source_fresh_native_camera_recording",
       "focus": "前瞻的实际构图与动态亮框；隐藏区域的遮挡/资格/交接/返回，实际植物暗室连续进出。"
     }
+  },
+  {
+    "id": "S_DEMO_FOUNDATION_01",
+    "event": "Demo内测后回头补世界与机关基础",
+    "date": "2026-11-26",
+    "background": "Previous public Demo contains Plains and two bosses.",
+    "conflict": "Scope reached before experience was satisfactory; developer reports softlocks, art and navigation/difficulty problems.",
+    "attempts": "Reconsider whole-world connections; define consistent mechanism library before composing rooms.",
+    "result": "Rebuild underway; no new finished room or experiential pass claimed.",
+    "truth_status": "developer_testimony_and_work_in_progress",
+    "evidence_status": "testimony_and_pinned_main_open_pr_documents",
+    "commit": "2b8be9a98a6d96a04ab14148214145e148fad882",
+    "base_commit": "baaf1dbb1828582a6c6aece891b2595f9089b60c",
+    "pr": [
+      163,
+      164,
+      165
+    ],
+    "branch": "feat/basic-mechanism-library",
+    "associated_media": "ep016-r2 native captures, authored animated SVGs",
+    "recordability": "original_demo_recordings_recovered",
+    "video_potential": "Specific confession and two-level design shift; unfinished result retained."
   }
 ]

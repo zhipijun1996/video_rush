@@ -1,0 +1,102 @@
+name: Demo retrospective narrated film
+on:
+  workflow_dispatch:
+    inputs:
+      recovery_run:
+        description: Optional successful ep017 run retaining the original source ZIP after ep15 expires
+        default: ''
+        required: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VIDEO_RUSH_EPISODE_ARCHIVES: ${{ github.workspace }}/build/episode-archives
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install editing tools
+        run: |
+          if [ -f /etc/apt/apt-mirrors.txt ]; then
+            printf '%s\n' 'https://archive.ubuntu.com/ubuntu/' | sudo tee /etc/apt/apt-mirrors.txt >/dev/null
+          fi
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 update -qq
+          sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=30 install -y --no-install-recommends ffmpeg fonts-noto-cjk
+          python -m pip install -e '.[test]' numpy
+          pytest -q
+      - name: Restore exact original captures, not the old edit
+        if: inputs.recovery_run == ''
+        run: |
+          mkdir -p build/episode-archives build/source
+          gh api repos/zhipijun1996/video_rush/actions/artifacts/14013879848/zip > build/episode-archives/3d6ce10ba0abcd08ab1a8512aea6ef1b0b9b1099fedf205f828c0f48e9dc122e.zip
+          python - <<'PY'
+          from pathlib import Path
+          from video_rush.common import sha
+          p=next(Path('build/episode-archives').glob('*.zip'))
+          assert sha(p)==p.stem, 'Original capture archive SHA256 mismatch'
+          PY
+      - uses: actions/download-artifact@v4
+        if: inputs.recovery_run != ''
+        with:
+          name: video-rush-ep017
+          run-id: ${{ inputs.recovery_run }}
+          github-token: ${{ github.token }}
+          path: build/recovery
+      - name: Restore retained source archive
+        if: inputs.recovery_run != ''
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          from video_rush.common import sha
+          h='3d6ce10ba0abcd08ab1a8512aea6ef1b0b9b1099fedf205f828c0f48e9dc122e'
+          matches=list(Path('build/recovery').rglob(h+'.zip'))
+          assert len(matches)==1 and sha(matches[0])==h
+          dest=Path('build/episode-archives')/(h+'.zip');dest.parent.mkdir(parents=True,exist_ok=True)
+          shutil.copyfile(matches[0],dest)
+          Path('build/source').mkdir(exist_ok=True)
+          PY
+      - name: Narrate, animate, edit, decode and validate
+        run: python -m tools.ep017_job
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-rush-ep017
+          path: |
+            build/episodes/ep017/
+            build/episode-archives/*.zip
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: success()
+        id: phone
+        with:
+          name: ep16-phone-movie-only
+          path: build/phone-ep017/*.mp4
+          retention-days: 14
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: ep16-cover-and-posting
+          path: |
+            build/episodes/ep017/cover.png
+            build/episodes/ep017/bilibili.md
+          retention-days: 14
+      - name: Delivery link
+        if: success()
+        env:
+          FILM_URL: ${{ steps.phone.outputs.artifact-url }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('[下载完整手机成片]('+os.environ['FILM_URL']+')\n\n技术检查通过；完整试听与审美待用户审核。未上传B站。')
+          PY

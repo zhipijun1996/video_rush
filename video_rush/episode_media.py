@@ -7,7 +7,7 @@ from pathlib import Path,PurePosixPath
 import requests
 from .common import sha,run,probe
 
-MAX_ZIP=160*1024*1024
+MAX_ZIP=512*1024*1024
 MAX_UNPACKED=512*1024*1024
 
 
@@ -48,22 +48,43 @@ def collect(asset,delivery,output):
             p=PurePosixPath(i.filename)
             if p.is_absolute() or '..' in p.parts or '\\' in i.filename or stat.S_ISLNK(i.external_attr>>16):raise ValueError('Unsafe delivery member')
         import json,hashlib
-        original=json.loads(z.read('sources.json'));matched=[a for a in original['assets'] if a['id']==asset['source_asset']]
-        if len(matched)!=1:raise ValueError('Prior media ID not unique/present')
-        prior=matched[0]
+        root=delivery.get('root','')
+        if root and (PurePosixPath(root).is_absolute() or '..' in PurePosixPath(root).parts or '\\' in root):
+            raise ValueError('Unsafe prior delivery root')
+        prefix=root.rstrip('/')+'/' if root else ''
+        original=json.loads(z.read(prefix+'sources.json'))
+        capture_format=delivery.get('format')=='gameplay_captures_v1'
+        if capture_format:
+            matched=[a for a in original['captures'] if a['stage']==asset['source_asset']]
+            if len(matched)!=1:raise ValueError('Prior capture ID not unique/present')
+            cap=matched[0]
+            if asset['kind']!='original_game_recording' or cap['commit']!=asset['commit'] or cap['movie_sha256']!=asset['sha256']:
+                raise ValueError('Prior capture provenance mismatch')
+            relative=PurePosixPath(cap['delivered_recording'])
+            if relative.is_absolute() or '..' in relative.parts or '\\' in str(relative):raise ValueError('Unsafe capture path')
+            member=prefix+str(relative)
+            prior=dict(cap,sha256=cap['movie_sha256'],kind='original_game_recording',
+                       source_url=f'https://github.com/{original["repository"]}/tree/{cap["commit"]}')
+        else:
+            matched=[a for a in original['assets'] if a['id']==asset['source_asset']]
+            if len(matched)!=1:raise ValueError('Prior media ID not unique/present')
+            prior=matched[0]
+            member=prefix+'media/'+Path(prior['local_path']).name
         if prior['sha256']!=asset['sha256'] or prior.get('commit')!=asset.get('commit') or prior['kind']!=asset['kind']:
             raise ValueError('Prior media identity or provenance mismatch')
-        member='media/'+Path(prior['local_path']).name
         if Path(member).suffix not in {'.mp4','.png','.jpg','.jpeg'}:raise ValueError('Unsupported prior media')
         data=z.read(member)
         if hashlib.sha256(data).hexdigest()!=asset['sha256']:raise ValueError('Prior media member hash mismatch')
         dest=output/(asset['id']+Path(member).suffix);dest.write_bytes(data)
         # Preserve original evidence verbatim, including its actual producer and date.
         for name in names:
-            if name.startswith('recording-evidence/') and not name.endswith('/'):
-                p=output.parent/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(z.read(name))
-        evidence=output.parent/'source-evidence'/('delivery-'+delivery['episode']+'-sources.json');evidence.parent.mkdir(exist_ok=True);evidence.write_bytes(z.read('sources.json'))
+            evidence_prefix=prefix+('recordings/'+asset['source_asset']+'/' if capture_format else 'recording-evidence/')
+            if name.startswith(evidence_prefix) and not name.endswith('/') and Path(name).suffix in {'.json','.log','.gd'}:
+                p=output.parent/'recording-evidence'/delivery['episode']/asset['source_asset']/Path(name).name
+                p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(z.read(name))
+        evidence=output.parent/'source-evidence'/('delivery-'+delivery['episode']+'-sources.json');evidence.parent.mkdir(exist_ok=True);evidence.write_bytes(z.read(prefix+'sources.json'))
     extra={k:prior[k] for k in ['recording_receipt','source_url','truth','rights'] if k in prior}
+    if capture_format:extra['original_capture']=cap
     if dest.suffix=='.mp4':extra['ffprobe']=probe(dest)
     if 'frame_seconds' in asset:
         seconds=asset['frame_seconds']

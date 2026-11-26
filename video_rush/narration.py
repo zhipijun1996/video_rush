@@ -9,6 +9,13 @@ from .common import duration, run, write, digest, sha
 
 async def _edge(text, path, voice, rate, pitch='+0Hz'):
     import edge_tts
+    # Edge's explicit certifi context otherwise ignores the managed runtime's
+    # inherited CA bundle. Add that trust without disabling TLS verification.
+    ca=os.getenv('SSL_CERT_FILE') or os.getenv('REQUESTS_CA_BUNDLE')
+    if ca:
+        import importlib
+        context=getattr(importlib.import_module('edge_tts.communicate'),'_SSL_CTX',None)
+        if context is not None:context.load_verify_locations(cafile=ca)
     # aiohttp does not automatically inherit HTTPS_PROXY for WebSockets.
     tts = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=os.getenv('HTTPS_PROXY') or os.getenv('https_proxy'),
                                connect_timeout=20, receive_timeout=45)

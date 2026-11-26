@@ -40,7 +40,7 @@ def background_music_filter(spec, duration):
 def delivery_members(output):
     output=Path(output)
     files=['final.mp4','cover.png','script.md','storyboard.json','subtitles.ass','bilibili.md','sources.json','report.json','phone-review.md']
-    for folder in ['original_uploads','source-evidence','browser-evidence','animation-evidence']:
+    for folder in ['original_uploads','source-evidence','browser-evidence','animation-evidence','recording-evidence']:
         files += [str(p.relative_to(output)) for p in sorted((output/folder).rglob('*')) if p.is_file()]
     return files
 
@@ -140,7 +140,7 @@ def _produce(spec_path, repo, *, output=None, backend='edge', piper_model=None, 
     stages('Shot Planning',spec['shots'],planning)
     def footage():
         media=collect(repo,a_spec,output/'media')
-        return [output/'media/manifest.json',*[a['local_path'] for a in media],*sorted((output/'recording-evidence').glob('*')),*sorted((output/'original_uploads').glob('*')),*[p for p in sorted((output/'source-evidence').rglob('*')) if p.is_file()],*sorted((output/'browser-evidence').glob('*'))]
+        return [output/'media/manifest.json',*[a['local_path'] for a in media],*[p for p in sorted((output/'recording-evidence').rglob('*')) if p.is_file()],*sorted((output/'original_uploads').glob('*')),*[p for p in sorted((output/'source-evidence').rglob('*')) if p.is_file()],*sorted((output/'browser-evidence').glob('*'))]
     recording_code=[sha(ROOT/'video_rush/recording.py'),sha(ROOT/'video_rush/git_media.py'),sha(ROOT/'video_rush/snapshot.py'),[sha(ROOT/'video_rush/drivers/weapon_showcase.gd'),sha(ROOT/'video_rush/drivers/special_weapons.gd'),sha(ROOT/'video_rush/drivers/route_weapons.gd')]] if any(a.get('origin')=='recording' for a in a_spec['assets']) else None
     world_code=[sha(ROOT/'video_rush/world_recording.py'),sha(ROOT/'video_rush/drivers/fixed_world_intro.gd'),sha(ROOT/'tools/current_gameplay_job.py'),sha(ROOT/'tools/record_current_gameplay.py')] if any(a.get('origin')=='world_recording' for a in a_spec['assets']) else None
     if any(a.get('origin')=='trial_recording' for a in a_spec['assets']):

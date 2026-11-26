@@ -18,9 +18,11 @@ def make(source, output, *, copy_audio=False):
     source=Path(source);output=Path(output)
     movie=source/'final.mp4'
     report=json.loads((source/'report.json').read_text())
-    manifest=json.loads((source/'delivery-manifest.json').read_text())['files']
+    manifest_path=source/('delivery-manifest.json' if (source/'delivery-manifest.json').exists() else 'delivery.json')
+    manifest=json.loads(manifest_path.read_text())['files']
     original_sha=sha(movie)
-    if not report['technical']['passed'] or original_sha!=report['movie_sha256'] or original_sha!=manifest['final.mp4']:
+    validated_sha=report.get('movie_sha256') or report.get('final',{}).get('sha256')
+    if not report['technical']['passed'] or original_sha!=validated_sha or original_sha!=manifest['final.mp4']:
         raise ValueError('Preview requires the verified complete master')
     output.parent.mkdir(parents=True,exist_ok=True)
     audio_args=['-c:a','copy'] if copy_audio else ['-c:a','aac','-b:a','80k','-ar','48000']
@@ -38,7 +40,7 @@ def make(source, output, *, copy_audio=False):
     if abs(float(after['format']['duration'])-float(before['format']['duration']))>.1:
         raise ValueError('Preview must retain the entire film')
     result=dict(master_sha256=original_sha,preview_sha256=sha(output),bytes=output.stat().st_size,
-                duration=after['format']['duration'],full_decode=True,audio_mode='master AAC packets copied' if copy_audio else '80k AAC derivative',edition='complete 720p phone preview; same edit and original game audio')
+                duration=after['format']['duration'],full_decode=True,audio_mode='master AAC packets copied' if copy_audio else '80k AAC derivative',edition='complete 720p phone preview; same edit and master soundtrack')
     output.with_suffix('.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False),flush=True)
     return result

@@ -1,0 +1,593 @@
+{
+  "schema_version": 2,
+  "episode": "ep017",
+  "title": "两个 Boss 都做了，我却决定先停下来 | 【失序之钟】独游折腾记 ep16【B站AI创造公开赛】",
+  "title_candidates": [
+    "Demo 做完才发现：我把地基给忘了 | 【失序之钟】独游折腾记 ep16【B站AI创造公开赛】"
+  ],
+  "repository": "zhipijun1996/gunman-rush",
+  "asset_spec": "episodes/ep017-assets.json",
+  "story_ids": [
+    "S_DEMO_FOUNDATION_01"
+  ],
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "playback_speed": 1.02,
+  "display_chapters": false,
+  "target_duration": [
+    180,
+    300
+  ],
+  "game_audio_gain": 0,
+  "music_gain": 0.13,
+  "editorial_status": "source_checked_human_phone_review_pending",
+  "shots": [
+    {
+      "id": "s01",
+      "chapter": "1",
+      "title": "好久没更新了",
+      "narration": "好久没更新了。之前我做出了一个 Demo。结果朋友玩完，我自己又反复玩了几遍，越玩越觉得：不对，地基好像没打好。",
+      "assets": [
+        "broken_bridge",
+        "patrol"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "historical-demo"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "montage",
+      "montage_weights": [
+        0.5,
+        0.5
+      ],
+      "emphasis": "Demo 做出来了，我却想停下来"
+    },
+    {
+      "id": "s02",
+      "chapter": "1",
+      "title": "当时以为，终于有样子了",
+      "narration": "风铃平原，一个完整区域，加上两个 Boss。当时想着，终于能拿给别人玩了。但真的让人进来，问题一下就暴露出来了。",
+      "assets": [
+        "dual_carriers",
+        "clockheart"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "historical-demo"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "montage",
+      "montage_weights": [
+        0.5,
+        0.5
+      ],
+      "emphasis": "有内容了，不代表体验完整了"
+    },
+    {
+      "id": "s03",
+      "chapter": "1",
+      "title": "试玩之后的问题",
+      "narration": "卡死的 Bug 很多，美术放在一起不协调。跳跃难度太大，路线又没什么引导。朋友容易迷路，我自己熟悉地图，反而不容易发现他们会卡在哪里。",
+      "assets": [
+        "problems"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s04",
+      "chapter": "1",
+      "title": "难，不应该难在看不懂",
+      "narration": "我想做的是反冲跳跃，是跨过难关之后的爽感。但如果连下一步往哪跳、走错了怎么回来都不清楚，那不一定是挑战，也可能只是我没把关卡讲明白。",
+      "assets": [
+        "p10",
+        "street"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "historical-demo"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "montage",
+      "montage_weights": [
+        0.65,
+        0.35
+      ]
+    },
+    {
+      "id": "s05",
+      "chapter": "1",
+      "title": "现在回头看",
+      "narration": "现在回头看，我有点为了做出 Demo，急着把内容往里塞。房间接上了，Boss 加上了，就觉得快成了。基础没稳，最后拼出来的，还是一个自己都不满意的低质量 Demo。",
+      "assets": [
+        "foundation"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s06",
+      "chapter": "1",
+      "title": "先把问题拆开",
+      "narration": "所以这次，我想先停下来重新想。最重要的两件事：房间之间，玩家为什么要往前走；房间里面，到底有什么值得玩的。",
+      "assets": [
+        "layers"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s07",
+      "chapter": "2",
+      "title": "先重想整个世界",
+      "narration": "路线的问题，光在某个路口加个箭头，恐怕不够。最近我一直在重新设计整个世界的房间连接：从哪进，通向哪，什么时候绕回来，沿途能看见什么。",
+      "assets": [
+        "atlas"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "world-data",
+        "channel"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s08",
+      "chapter": "2",
+      "title": "引导不等于只留一条路",
+      "narration": "我也不想把探索做成跟着箭头走。希望主路有能记住的目标，支路有值得绕过去的东西。玩家可以自己选，但至少知道，自己在为什么探索。",
+      "assets": [
+        "route"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "design-goal"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s09",
+      "chapter": "2",
+      "title": "回访也得有意思",
+      "narration": "有些地方，第一次先看见，暂时过不去。拿到新能力，再回来开出一条近路。我希望玩家能认出：哦，原来这里是通的。而不是又在同一片地方迷路。",
+      "assets": [
+        "revisit"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "design-goal"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s10",
+      "chapter": "2",
+      "title": "再回到房间里面",
+      "narration": "但世界图画得再完整，也不等于里面的房间好玩。这回我想借鉴一点马里奥制造的思路：先设定一套机关库，再用这些机关组合玩法和关卡。",
+      "assets": [
+        "library"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "mechanisms"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s11",
+      "chapter": "2",
+      "title": "先做清楚一条规则",
+      "narration": "比如射击风铃，门就打开。先让玩家在安全的位置，看清楚打哪儿、什么东西发生变化。失败之后怎么重试，也跟机关本身一起设计。",
+      "assets": [
+        "bell"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "mechanisms",
+        "design-goal"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s12",
+      "chapter": "2",
+      "title": "再变化和组合",
+      "narration": "懂了这个规则，再加一个移动平台，或者让它和反冲跳跃配合。难度一点点往上长，而不是每进一间房，就突然换一套完全不一样的规则。",
+      "assets": [
+        "progression"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "mechanisms",
+        "design-goal"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s13",
+      "chapter": "3",
+      "title": "一致，不等于重复",
+      "narration": "这样我希望，同样的机关，不管换到哪个区域，基本反应都一致。变化放在空间、组合和节奏里。玩家不用重新猜规则，我和 AI 也有同一套依据。",
+      "assets": [
+        "consistency"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "mechanisms"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s14",
+      "chapter": "3",
+      "title": "不是换个库，就自动好玩",
+      "narration": "当然，做个机关库，不会自动长出好关卡。平台怎么摆，怎么引导，哪里该紧张，哪里能歇一下，还是得我自己设计，再进游戏里一遍遍试。",
+      "assets": [
+        "next"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "mechanisms"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s15",
+      "chapter": "3",
+      "title": "现在还在重做",
+      "narration": "现在，基础机关已经有了能运行的测试场景，世界连接也在重新梳理。但重做版的正式新关卡，还在起步。能运行，和玩起来舒服，真的是两回事。",
+      "assets": [
+        "status"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "current",
+        "mechanism-status"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s16",
+      "chapter": "3",
+      "title": "先认真做好一小段",
+      "narration": "接下来我不想再急着把整张图铺满。先认真做一小段，让人走得明白，玩得顺畅，再请朋友来试。哪里不舒服，就回去改，别急着给自己判定完成。",
+      "assets": [
+        "repair",
+        "broken_bridge"
+      ],
+      "offsets": [
+        3,
+        7
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "historical-demo"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "montage",
+      "montage_weights": [
+        0.72,
+        0.28
+      ]
+    },
+    {
+      "id": "s17",
+      "chapter": "3",
+      "title": "这次先把地基补上",
+      "narration": "之前做的东西，要推翻，肯定舍不得。但我还是想把这个游戏做好。现在也没想明白所有答案，先往下试试。如果你也做过关卡，或者玩我的 Demo 迷过路，欢迎给我点建议。",
+      "assets": [
+        "dual_carriers",
+        "patrol"
+      ],
+      "offsets": [
+        10,
+        7
+      ],
+      "prs": [],
+      "evidence": [
+        "user",
+        "historical-demo"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_testimony_and_personal_design_reflection",
+      "fact_check": "User testimony for experience and causes; exact source for implementation state. No fabricated playtest quotes, bug footage or claim that the rebuild is fun/finished.",
+      "presentation": "montage",
+      "montage_weights": [
+        0.5,
+        0.5
+      ],
+      "emphasis": "这次，先把地基补上"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "user",
+      "kind": "user_testimony",
+      "text": "2026-11-26 user: Demo had two bosses and Plains; friends and repeated personal play exposed softlocks, incoherent art, excessive difficulty, poor guidance and getting lost. Rushed a low-quality Demo; reconsider world connections and use mechanism-library-first room design. These are testimony, not independently reproduced bug reports."
+    },
+    {
+      "id": "historical-demo",
+      "kind": "verified_prior_native_captures",
+      "commit": "baaf1dbb1828582a6c6aece891b2595f9089b60c",
+      "artifact_id": 14013879848,
+      "archive_sha256": "3d6ce10ba0abcd08ab1a8512aea6ef1b0b9b1099fedf205f828c0f48e9dc122e",
+      "text": "Raw recordings from production ep016-r2 / public ep15. Exact source file hashes, native traces and source receipts preserved. Independent room starts; no new bug reproduction implied."
+    },
+    {
+      "id": "design-goal",
+      "kind": "editorial_interpretation",
+      "text": "Concrete examples explain intended approach, not documented private epiphanies or proof of implemented fun."
+    },
+    {
+      "id": "current",
+      "repository": "zhipijun1996/gunman-rush",
+      "commit": "2b8be9a98a6d96a04ab14148214145e148fad882",
+      "path": "docs/project/current_state.md",
+      "blob_sha": "87d34a15ce79a2892ddd2a7e5768a0e897d4c59b",
+      "sha256": "b936f21da67e9f00835b665079c94f998e7ca2ba03b4e2a5dd5555cda3ebddf2",
+      "url": "https://raw.githubusercontent.com/zhipijun1996/gunman-rush/2b8be9a98a6d96a04ab14148214145e148fad882/docs/project/current_state.md",
+      "verified_quotes": [
+        "零个已发布房间"
+      ],
+      "kind": "pinned_repository_document"
+    },
+    {
+      "id": "channel",
+      "repository": "zhipijun1996/gunman-rush",
+      "commit": "2b8be9a98a6d96a04ab14148214145e148fad882",
+      "path": "docs/data/world/content_channel.md",
+      "blob_sha": "df08f828e330b1ee43ad7aecce3833b7458ee6fc",
+      "sha256": "0114086ff064764e37f2c9f0c439ead7f5cfde4b41ea101a0f245668b9b446ad",
+      "url": "https://raw.githubusercontent.com/zhipijun1996/gunman-rush/2b8be9a98a6d96a04ab14148214145e148fad882/docs/data/world/content_channel.md",
+      "verified_quotes": [
+        "地图坐标是规划单位"
+      ],
+      "kind": "pinned_repository_document"
+    },
+    {
+      "id": "mechanisms",
+      "repository": "zhipijun1996/gunman-rush",
+      "commit": "ce560e46bd90503c8f905849002d0ac97c145267",
+      "path": "docs/data/失序之钟_基本机关库.md",
+      "blob_sha": "91b4b2df4612cc86e2255e18c62724db406b01ae",
+      "sha256": "93981c3acb13d7c1c20c41d9e12d2e21c478010e6b9778840bfeb5d1e4b8f48f",
+      "url": "https://raw.githubusercontent.com/zhipijun1996/gunman-rush/ce560e46bd90503c8f905849002d0ac97c145267/docs/data/失序之钟_基本机关库.md",
+      "verified_quotes": [
+        "失败重试"
+      ],
+      "kind": "pinned_repository_document"
+    },
+    {
+      "id": "mechanism-status",
+      "repository": "zhipijun1996/gunman-rush",
+      "commit": "ce560e46bd90503c8f905849002d0ac97c145267",
+      "path": "docs/project/worklines/mechanism_libraries/scope.md",
+      "blob_sha": "35b2881da3ba7e73ee1d8cfca54c5a65e1efdfcb",
+      "sha256": "a102f3f74769a2796e0da0f085bc9f857ae3e7c40cdf029fd62880eed0b44cfd",
+      "url": "https://raw.githubusercontent.com/zhipijun1996/gunman-rush/ce560e46bd90503c8f905849002d0ac97c145267/docs/project/worklines/mechanism_libraries/scope.md",
+      "verified_quotes": [
+        "正式世界内容由房间设计工作线独立交付"
+      ],
+      "kind": "pinned_repository_document"
+    },
+    {
+      "id": "world-data",
+      "repository": "zhipijun1996/gunman-rush",
+      "commit": "2b8be9a98a6d96a04ab14148214145e148fad882",
+      "path": "production/config/imported_world/releases/4dedbd583e39be42d43f63c40eda7665db15d743d7e763d6a1356d5e8a8595af/content.json",
+      "blob_sha": "cb1688c8b19fae286498279497dad13495b24b4f",
+      "sha256": "4dedbd583e39be42d43f63c40eda7665db15d743d7e763d6a1356d5e8a8595af",
+      "url": "https://raw.githubusercontent.com/zhipijun1996/gunman-rush/2b8be9a98a6d96a04ab14148214145e148fad882/production/config/imported_world/releases/4dedbd583e39be42d43f63c40eda7665db15d743d7e763d6a1356d5e8a8595af/content.json",
+      "verified_quotes": [],
+      "kind": "pinned_repository_document"
+    }
+  ],
+  "research_scope": {
+    "repository": "zhipijun1996/gunman-rush",
+    "main_commit": "2b8be9a98a6d96a04ab14148214145e148fad882",
+    "mechanism_branch": "feat/basic-mechanism-library",
+    "mechanism_commit": "ce560e46bd90503c8f905849002d0ac97c145267",
+    "mechanism_pr": 165,
+    "mechanism_pr_status": "open_not_merged_at_research",
+    "inspected_prs": [
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      162,
+      163,
+      164,
+      165
+    ],
+    "coverage": "Targeted continuation research of current main, recent PRs, important open world/art/editor branches and exact library documents; not a fresh full-history scan.",
+    "limitations": [
+      "Subjective feedback and Demo bug frequency supplied by developer, not reproduced here.",
+      "Old recordings are not current rebuilt rooms.",
+      "PR165 is an open branch; test scenes are not a finished new world."
+    ]
+  },
+  "cover_assets": [
+    "p10",
+    "patrol"
+  ],
+  "cover": {
+    "layout": "diagram",
+    "background": "#101b2b",
+    "elements": [
+      {
+        "type": "text",
+        "x": 110,
+        "y": 150,
+        "text": "失序之钟 · 独游折腾记 ep16",
+        "size": 42,
+        "color": "#82dcca",
+        "width": 1700,
+        "bold": false
+      },
+      {
+        "type": "text",
+        "x": 100,
+        "y": 300,
+        "text": "Demo 做出来了",
+        "size": 113,
+        "color": "#edf2f7",
+        "width": 1700,
+        "bold": true
+      },
+      {
+        "type": "text",
+        "x": 100,
+        "y": 480,
+        "text": "地基却没打好",
+        "size": 117,
+        "color": "#f5c879",
+        "width": 1700,
+        "bold": true
+      },
+      {
+        "type": "text",
+        "x": 110,
+        "y": 720,
+        "text": "两个 Boss 之后，决定先停下来",
+        "size": 49,
+        "color": "#edf2f7",
+        "width": 1700,
+        "bold": false
+      },
+      {
+        "type": "text",
+        "x": 110,
+        "y": 860,
+        "text": "内测复盘 / 世界路线 / 机关库",
+        "size": 37,
+        "color": "#9eafbd",
+        "width": 1700,
+        "bold": false
+      }
+    ]
+  },
+  "comparison": "Original old Demo clips versus labelled current planning diagrams. No matched before/after, reproduced bugs, completed rooms or successful experiential acceptance implied.",
+  "comparison_review": "是否像一次真实个人复盘；是否分清用户反馈、旧Demo、世界规划、机关测试；规则统一是否讲清；结尾不把重做说成成功。",
+  "bilibili_body": "好久没更新了。\n\n之前做出了包含风铃平原和两个 Boss 的 Demo，但朋友内测和自己反复试玩后，发现卡死、美术不协调、难度和路线引导都有很多问题。现在回头看，是地基还没打好，就急着想把 Demo 做出来。\n\n这期聊聊我的反思，以及最近准备怎么改：重新梳理整个世界的房间连接，房间里借鉴马里奥制造的编辑思路，先做机关库，再组合玩法与关卡。\n\n目前仍在重做和试验，尚未做出满意的新关卡。画面包含上一版 Demo 的原始录屏选段，以及明确标注的规划与原理示意；不把示意图当实机。\n\n如果你也做过关卡，或者试玩时迷过路，欢迎给我点建议。AI辅助开发和视频制作，中文AI配音。\n\n#B站AI创造公开赛# #独立游戏# #类银河恶魔城# #Godot# #失序之钟#",
+  "rights": {
+    "project": "User-owned game; original Underworld Tileset / Asouris notice retained, project use authorized.",
+    "diagrams": "Original editorial vectors; not Mario footage or gameplay.",
+    "narration": "Microsoft Edge Yunxi, synthetic voice; service terms apply.",
+    "font": "Noto Sans CJK, SIL OFL",
+    "music": "Original procedural score, no external samples; provenance generated by tools/ep017_job.py."
+  }
+}
