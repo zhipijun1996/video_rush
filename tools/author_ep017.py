@@ -49,7 +49,7 @@ def card(g,x,y,w,h,title,body,group,color=CYAN):
 
 
 def complaints():
-    g=page('做出来了，但玩起来问题很多','朋友内测 + 自己反复试玩 · 开发者亲述，非聊天截图')
+    g=page('做出来了，但玩起来问题很多','朋友内测 + 自己反复试玩 · 这次的体验复盘')
     for i,(a,b) in enumerate([('卡死 Bug','最基本的顺畅游玩也没保证'),('画面不协调','素材放在一起，还是不舒服'),('难度与引导','跳不过去，还不知道该往哪走')]):
         card(g,95+i*580,385,550,240,a,b,'c'+str(i),RED if i==0 else GOLD);move(g,'c'+str(i),.04+i*.20)
     g['elements'] += [text(100,768,'迷路 ≠ 探索感',63,GOLD,'end'),text(750,785,'卡住 ≠ 有挑战',46,RED,'end')];move(g,'end',.72)
@@ -75,7 +75,7 @@ def two_layers():
 
 
 def route():
-    g=page('想让玩家有选择，也能找到方向','示例关系图 · 不代表最终世界地图或实机路线')
+    g=page('想让玩家有选择，也能找到方向','主路有方向，支路有选择，回头能有新发现')
     nodes=[(130,540,'出发'),(550,540,'地标'),(1000,540,'新能力'),(1510,540,'目标'),(560,340,'支路奖励'),(1030,740,'旧路捷径')]
     for i,(x,y,label) in enumerate(nodes):
         group='n'+str(i);g['elements'] += [rect(x,y,260,95,GOLD if i==4 else CYAN,group),text(x+25,y+27,label,37,WHITE,group,220)];move(g,group,.03+i*.07)
@@ -87,7 +87,7 @@ def route():
 
 
 def world_atlas(data):
-    g=page('最近在重新梳理整个世界的房间连接','实际设计数据重绘 · 310 个规划房间 / 不是 310 个可玩房间')
+    g=page('最近在重新梳理整个世界的房间连接','最近的世界规划 · 房间连接仍在设计，关卡还没有完成')
     rooms=[r for r in data['rooms'] if r['map_layer']=='world']
     xs=[r['rect'][0] for r in rooms];ys=[r['rect'][1] for r in rooms]
     x0,y0=min(xs),min(ys);x1=max(r['rect'][0]+r['rect'][2] for r in rooms);y1=max(r['rect'][1]+r['rect'][3] for r in rooms)
@@ -113,7 +113,7 @@ def return_path():
 
 
 def library():
-    g=page('房间里，先做一套“机关库”','借鉴马里奥制造的编辑思路 · 下方为原理示意，不是游戏画面')
+    g=page('房间里，先做一套“机关库”','借鉴马里奥制造：用固定规则，组合不同玩法')
     for i,(name,desc) in enumerate([('射击风铃','打中 → 发出信号'),('移动载台','沿固定路径运行'),('机关门','收到信号 → 打开'),('安全恢复点','失败 → 就近重试')]):
         x=110+i*450;group='part'+str(i);card(g,x,400,420,260,name,desc,group,[GOLD,CYAN,GOLD,CYAN][i]);move(g,group,.02+i*.17,offset=(0,70))
     g['elements'] += [text(260,790,'每件先把行为、反馈和失败后的恢复讲清楚',44,WHITE,'rule',1540)];move(g,'rule',.72)
@@ -121,7 +121,7 @@ def library():
 
 
 def bell_demo():
-    g=page('比如：先让人看懂“打中，就会打开”','机关联动示意 · 实际关卡还需真实操作验证')
+    g=page('比如：先让人看懂“打中，就会打开”','先在安全的位置，观察操作和结果')
     g['elements'] += [rect(100,730,710,55,MUTED,fill='#26354b'),rect(1270,730,540,55,MUTED,fill='#26354b'),
         text(130,365,'安全观察点',37,MUTED),text(800,365,'射击风铃',37,GOLD),text(1400,365,'看得见的结果',37,CYAN),
         circle(300,660,23,CYAN),line([[300,680],[300,728]],CYAN,width=7),
@@ -156,7 +156,7 @@ def consistency():
 
 
 def status():
-    g=page('已经开始重做，但远没到“做好了”','截至本期取材：main + 尚未合入的机关库分支')
+    g=page('已经开始重做，但远没到“做好了”','世界重新设计中 · 正式新关卡仍未完成')
     card(g,120,390,800,310,'现在有了什么','世界连接设计 / 基础机关与测试场景','now',CYAN)
     card(g,1000,390,800,310,'仍然缺什么','正式新关卡 / 连续试玩 / 体验打磨','later',GOLD)
     move(g,'now',.05);move(g,'later',.4)
