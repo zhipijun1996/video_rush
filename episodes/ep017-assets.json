@@ -14331,12 +14331,12 @@
           },
           {
             "type": "text",
-            "x": 1400,
+            "x": 1600,
             "y": 365,
             "text": "看得见的结果",
             "size": 37,
             "color": "#82dcca",
-            "width": 1700,
+            "width": 270,
             "bold": false
           },
           {

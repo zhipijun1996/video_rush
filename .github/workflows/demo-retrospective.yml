@@ -61,6 +61,12 @@ jobs:
           dest=Path('build/episode-archives')/(h+'.zip');dest.parent.mkdir(parents=True,exist_ok=True)
           shutil.copyfile(matches[0],dest)
           Path('build/source').mkdir(exist_ok=True)
+          # Reuse expensive narration/cuts only after validating the retained
+          # master and every delivered file; stages still compare current inputs.
+          from video_rush.publish import verified_files
+          previous=Path('build/recovery/episodes/ep017')
+          verified_files(previous)
+          shutil.copytree(previous,'build/episodes/ep017',dirs_exist_ok=True)
           PY
       - name: Narrate, animate, edit, decode and validate
         run: python -m tools.ep017_job

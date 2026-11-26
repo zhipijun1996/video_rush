@@ -123,7 +123,7 @@ def library():
 def bell_demo():
     g=page('比如：先让人看懂“打中，就会打开”','先在安全的位置，观察操作和结果')
     g['elements'] += [rect(100,730,710,55,MUTED,fill='#26354b'),rect(1270,730,540,55,MUTED,fill='#26354b'),
-        text(130,365,'安全观察点',37,MUTED),text(800,365,'射击风铃',37,GOLD),text(1400,365,'看得见的结果',37,CYAN),
+        text(130,365,'安全观察点',37,MUTED),text(800,365,'射击风铃',37,GOLD),text(1600,365,'看得见的结果',37,CYAN,width=270),
         circle(300,660,23,CYAN),line([[300,680],[300,728]],CYAN,width=7),
         rect(905,485,75,110,GOLD,fill='#665234'),rect(1430,485,100,245,GOLD,'door',fill='#705633'),
         circle(380,600,12,GOLD,'bullet'),line([[980,540],[1340,540]],GOLD,'signal',arrow=True),
