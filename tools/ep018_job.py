@@ -74,7 +74,7 @@ def inputs():
     still('parts','experiments/art15/v4/props/meadow.png','A1.5   /   分层合成用物件图集',kind='source_art')
     for key,part,label in [('dawn','film/rescue.mp4','自动重录'),('world','atlas/atlas.png','整房取景'),
                            ('claw','film/0080.png','返工后 · 入口'),('hit','film/0564.png','返工后 · 击铃'),
-                           ('home','film/1930.png','归巢截帧')]:
+                           ('ride','film/1620.png','登篮截帧'),('home','film/1930.png','归巢截帧')]:
         capture(key,'pr/build/art2/'+part,'experiments/art2/render.gd','P06 晨潮   /   A2 视觉实验 · '+label)
     assets.extend([
         card('question','我把两件事混在了一起',[('想让人体验什么','走过去就好，还是值得回头？'),('我给的提示','运粮场、吊盘、两杆秤'),('先留个空白','把「怎么做」留给设计者')]),
