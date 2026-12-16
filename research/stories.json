@@ -2035,5 +2035,45 @@
     "associated_media": "ep016-r2 native captures, authored animated SVGs",
     "recordability": "original_demo_recordings_recovered",
     "video_potential": "Specific confession and two-level design shift; unfinished result retained."
+  },
+  {
+    "id": "S_P06_DAWN",
+    "event": "先不说房间名，再问为什么要回头",
+    "date": "2026-12-16",
+    "background": "旧 P06 是运粮场，V46 尝试独立三室样板和沿用旧规则的跨房试装。",
+    "conflict": "直走约 5.6 秒，敲双铃走高路约 27 秒。少跳几步能让初见者愿意回头吗？",
+    "attempts": [
+      "按角色隔离上下文、四案匿名选稿、总监初读与两路顾问",
+      "双铃灰盒增加可选的雏鸟归巢",
+      "四种同机位画法及晨潮 A2 动态合成"
+    ],
+    "result": "隔离样板，非正式接入。上下文污染为作者假说。",
+    "truth_status": "preview_only",
+    "evidence_status": "PR 179 head plus developer testimony",
+    "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+    "base_commit": "1948a532fff94dddc092b031530e2f06b14c0833",
+    "pr": 179,
+    "branch": "codex/autonomous-workflow",
+    "associated_media": [
+      "experiments/art2/render.gd",
+      "experiments/space2/capture.gd"
+    ],
+    "recordability": "Godot 4.7.2 gunman_sd1",
+    "video_potential": "同房号实机对照，雏鸟归巢",
+    "sources": [
+      "https://github.com/zhipijun1996/gunman-rush/blob/1948a532fff94dddc092b031530e2f06b14c0833/art/rooms/P06/README.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/art.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/motion.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/afterwind.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/dispatch.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/review.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/distill.json",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/bells-case.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art1/README.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art15/README.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/README.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/observations.md",
+      "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/dawn-handoff.md"
+    ]
   }
 ]

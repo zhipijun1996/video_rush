@@ -1,0 +1,64 @@
+name: P06 narrated comparison (ep17)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install tools
+        run: |
+          if [ -f /etc/apt/apt-mirrors.txt ]; then
+            printf '%s\n' 'https://archive.ubuntu.com/ubuntu/' | sudo tee /etc/apt/apt-mirrors.txt >/dev/null
+          fi
+          sudo apt-get -o Acquire::Retries=2 update -qq
+          sudo apt-get -o Acquire::Retries=2 install -y ffmpeg fonts-noto-cjk xvfb xauth libgl1-mesa-dri
+          python -m pip install -e . numpy cairosvg
+      - name: Extract pinned experiments and check engine
+        run: bash tools/ep018_setup.sh
+      - name: Replay P06, V46 and original routes
+        run: |
+          Xvfb :176 -screen 0 4800x2800x24 -nolisten tcp &
+          for job in pr grey art old v sunset; do
+            echo "::group::$job"
+            bash tools/ep018_capture.sh "$job"
+            echo "::endgroup::"
+          done
+      - name: Synthesize, edit and verify
+        run: |
+          for attempt in 1 2 3; do
+            python -m tools.ep018_job && exit 0
+            sleep 5
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ep17-phone
+          path: build/phone-ep018/ep17.mp4
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ep17-master
+          path: build/episodes/ep018/final.mp4
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ep17-delivery
+          path: |
+            build/episodes/ep018/*.json
+            build/episodes/ep018/*.md
+            build/episodes/ep018/*.ass
+            build/episodes/ep018/cover.png
+            build/episodes/ep018/final.mp4
+            build/episodes/ep018/source-evidence/
+          if-no-files-found: error
+          retention-days: 30

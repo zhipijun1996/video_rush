@@ -1,0 +1,918 @@
+{
+  "schema_version": 2,
+  "episode": "ep018",
+  "title": "我把旧设计瞒着 AI，它反而开窍了？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+  "title_candidates": [
+    "我把旧设计瞒着 AI，它反而开窍了？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+    "做一间房，为什么要先让 AI 忘掉攻略？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】"
+  ],
+  "repository": "zhipijun1996/gunman-rush",
+  "asset_spec": "build/ep018-assets.json",
+  "story_ids": [
+    "S_P06_DAWN"
+  ],
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+5%",
+  "playback_speed": 1.02,
+  "display_chapters": false,
+  "target_duration": [
+    180,
+    300
+  ],
+  "game_audio_gain": 0,
+  "music_gain": 0.16,
+  "editorial_status": "source_checked_human_phone_review_pending",
+  "shots": [
+    {
+      "id": "s01",
+      "chapter": "1",
+      "title": "两版 P06",
+      "narration": "这两版，都是失序之钟的第六号房间。左边沿用了旧设计。右边，开工时我连房间名都没告诉它。你更想玩哪个？",
+      "assets": [
+        "old",
+        "dawn"
+      ],
+      "offsets": [
+        3,
+        11
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "old",
+        "flow",
+        "a2"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "同一房号，你选哪版？",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "display_source": "左   V45 原版       /       右   P06 晨潮实验     ·     重录，非同路线",
+      "presentation": "split"
+    },
+    {
+      "id": "s02",
+      "chapter": "1",
+      "title": "看别人做游戏",
+      "narration": "最近，刷到网上一堆特别漂亮的游戏。看得我手痒，赶紧拿新出的 GPT Astra 六点三，试了试我的失序之钟。",
+      "assets": [
+        "mill",
+        "canal",
+        "station"
+      ],
+      "offsets": [
+        0,
+        0,
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "art"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "GPT Astra 6.3",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage"
+    },
+    {
+      "id": "s03",
+      "chapter": "1",
+      "title": "先做好一间",
+      "narration": "也不贪心。三百多个房间，你先给我做好一个。结果一看，嗯，还是我熟悉的那个味儿。",
+      "assets": [
+        "old"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "old"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "三百多间，先试一间",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s04",
+      "chapter": "1",
+      "title": "熟悉的味道",
+      "narration": "我就想，会不会是以前那堆破烂，我自己舍不得删，它还以为那是我的审美？",
+      "assets": [
+        "millmap"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "old"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "旧设计，会不会成了标准答案？",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s05",
+      "chapter": "1",
+      "title": "独立样板",
+      "narration": "于是我单独开了实验分支，做了第四十六版的样板间。你看这版，麦田，磨坊，远处的钟楼。哎，这个味儿对了。",
+      "assets": [
+        "high"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "wind"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "V46  /  风歇之时",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "sfx": "pop"
+    },
+    {
+      "id": "s06",
+      "chapter": "1",
+      "title": "下次想走哪边",
+      "narration": "可真让我玩呢？上面能走，下面也能走。我自己看着画面，想的是这风车真好看。至于下一趟想走哪条路，我没什么念想。",
+      "assets": [
+        "high"
+      ],
+      "offsets": [
+        11.3
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "wind"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s07",
+      "chapter": "1",
+      "title": "接回旧设计",
+      "narration": "那把以前设计好的关卡接回来呢？看这段运粮场，原来的碰撞、吊盘、双秤，都还在。能玩了。可这一接，我又不太满意了。",
+      "assets": [
+        "road"
+      ],
+      "offsets": [
+        1
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "motion"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "V46  /  运粮场跨房试装",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s08",
+      "chapter": "1",
+      "title": "还不能下结论",
+      "narration": "我最怀疑的，是上下文污染。当然，场景和任务都换过，这几次也算不上严格的对照实验。",
+      "assets": [
+        "road",
+        "high"
+      ],
+      "offsets": [
+        15,
+        23.5
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "motion",
+        "wind"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "我的猜测：上下文污染",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage"
+    },
+    {
+      "id": "s09",
+      "chapter": "1",
+      "title": "运粮场",
+      "narration": "举个例子。假如我告诉你，这儿叫运粮场，之前有两杆秤。你第一反应，是不是已经在想，这两杆秤怎么摆了？",
+      "assets": [
+        "old"
+      ],
+      "offsets": [
+        6
+      ],
+      "prs": [],
+      "evidence": [
+        "me",
+        "old"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "先想到了秤，还是先想到了玩法？",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s10",
+      "chapter": "2",
+      "title": "题目和答案",
+      "narration": "可我连这间房到底要不要秤，都还没想明白。所以这次，我把出题和给答案，彻底分开了。",
+      "assets": [
+        "question"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "me",
+        "flow"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s11",
+      "chapter": "2",
+      "title": "整段旅程",
+      "narration": "先看玩家刚经历了什么。上一间刚手忙脚乱地跳完，这间还要接着折腾他吗？还是给他一条好走的路，旁边藏点东西，勾他自己去看？",
+      "assets": [
+        "mission"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "flow",
+        "me"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s12",
+      "chapter": "2",
+      "title": "谁该知道什么",
+      "narration": "我把活拆开，交给不同的 AI 助手，也就是 Subagent。主助手负责派活。每个新助手，只拿自己这一步用得着的资料。",
+      "assets": [
+        "roles"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "flow"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s13",
+      "chapter": "2",
+      "title": "首轮匿名",
+      "narration": "第一轮，只给出入口，玩家会什么，还有这间房想让人体验什么。房名、旧地图、用什么机关，统统先藏起来。",
+      "assets": [
+        "brief"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "flow",
+        "ideas"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s14",
+      "chapter": "2",
+      "title": "无字盲选",
+      "narration": "这是第六号房间的四份草图。四个助手各画一整间，互相看不见。总监也先别看说明。光看这张图，你第一眼想往哪走？",
+      "assets": [
+        "draft1",
+        "draft2",
+        "draft3",
+        "draft4"
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "ideas",
+        "choice"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "先不看说明，第一眼想去哪儿？",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "sfx": "pop"
+    },
+    {
+      "id": "s15",
+      "chapter": "2",
+      "title": "拆开看",
+      "narration": "把答案记下来，再揭晓玩法。一个顾问看，站在角色这个高度，能不能看见那个口。另一个专挑毛病，跳空了怎么办？绕一圈回来，图啥？",
+      "assets": [
+        "draft4",
+        "revise"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "flow",
+        "choice"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "action_labels": [
+        {
+          "start": 0.4,
+          "end": 5.8,
+          "text": "空间顾问   /   看得到吗？"
+        },
+        {
+          "start": 6.2,
+          "end": 11.8,
+          "text": "玩法顾问   /   值得去吗？"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "chapter": "2",
+      "title": "四号再创作",
+      "narration": "最后选四号。总监把问题丢回去，原作者再改。等到跟风铃平原的设定合在一起，草图上追着小珠子跑的玩法，慢慢就变成了双铃渡。",
+      "assets": [
+        "revise",
+        "grey"
+      ],
+      "offsets": [
+        0,
+        1
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "choice",
+        "ideas",
+        "bells"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "04  /  改一轮，再接回区域设定",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "montage_weights": [
+        0.41,
+        0.59
+      ]
+    },
+    {
+      "id": "s17",
+      "chapter": "3",
+      "title": "灰盒跑起来",
+      "narration": "先用真正的角色，跑一趟这个色块搭的关卡。再找没看过攻略的助手来试。要是改了路线，上一版的审核就不算了。",
+      "assets": [
+        "grey"
+      ],
+      "offsets": [
+        10
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "flow",
+        "ideas",
+        "bells"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s18",
+      "chapter": "3",
+      "title": "两条出口路线",
+      "narration": "这一跑，有个问题特别扎心。直接往右，五秒多，出去了。绕一大圈，敲两口铃，再从高处出去，二十七秒。",
+      "assets": [
+        "direct",
+        "chase"
+      ],
+      "offsets": [
+        0,
+        1
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "bells"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "montage_weights": [
+        0.47,
+        0.53
+      ],
+      "action_labels": [
+        {
+          "start": 0.1,
+          "end": 5.1,
+          "text": "直走    约 5.6 秒"
+        },
+        {
+          "start": 5.3,
+          "end": 10.7,
+          "text": "双铃高路    约 27 秒  ·  节选"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "chapter": "3",
+      "title": "近道的代价",
+      "narration": "我还觉得自己给玩家开了条近道。好家伙，光是为了抄这条近道，就多花了二十多秒。",
+      "assets": [
+        "chase"
+      ],
+      "offsets": [
+        16
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "bells",
+        "me"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "多花了约 21 秒",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘"
+    },
+    {
+      "id": "s20",
+      "chapter": "3",
+      "title": "多一个回头的理由",
+      "narration": "后来我特别喜欢的一个改动，就是在岔路前，放了这么一只小鸟。它在篮子里，家在上面。你要是赶时间，照样可以走。",
+      "assets": [
+        "birdgrey",
+        "grey"
+      ],
+      "offsets": [
+        0,
+        23
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "bells"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "safe_frame": true,
+      "montage_weights": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "id": "s21",
+      "chapter": "4",
+      "title": "同机位换四种画法",
+      "narration": "玩法先试到这儿，再上美术。同一个地方，四种画法。第一眼能不能找到人？下一脚踩哪儿？这些看不清，画得再漂亮也得改。",
+      "assets": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "paint"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "你先看到了谁？",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "sfx": "pop"
+    },
+    {
+      "id": "s22",
+      "chapter": "4",
+      "title": "同一题材，三种做法",
+      "narration": "选了晨潮这个方向，又试了纯代码画，整张概念图，还有把远景、岩石、零件分开画，放进引擎一层一层拼。",
+      "assets": [
+        "painted",
+        "goal",
+        "parts"
+      ],
+      "offsets": [
+        0,
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "craft"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage"
+    },
+    {
+      "id": "s23",
+      "chapter": "4",
+      "title": "现在的晨潮",
+      "narration": "这是现在的第六号房间，晨潮。跑过草丛，草会跟着动。远处几层山坡错开，风车转，影子也跟着转。",
+      "assets": [
+        "dawn"
+      ],
+      "offsets": [
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "a2",
+        "limit"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "P06  /  晨潮  A2",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "safe_frame": true,
+      "sfx": "bell"
+    },
+    {
+      "id": "s24",
+      "chapter": "4",
+      "title": "美术也要重新审",
+      "narration": "美术加完还得再审。有个看图的助手，把底下的开口看成了会合上的爪子。后来底下补了标记，敲铃也加了一道风痕。",
+      "assets": [
+        "claw",
+        "hit"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "blind",
+        "a2"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "safe_frame": true,
+      "montage_weights": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "id": "s25",
+      "chapter": "4",
+      "title": "送它回家",
+      "narration": "等两边的铃都敲完，再回到井口。上篮子，陪它坐一趟。到站还不算，得自己跳到鸟巢旁边。好，回家了。",
+      "assets": [
+        "dawn"
+      ],
+      "offsets": [
+        22.8
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "bells",
+        "a2"
+      ],
+      "transition": "cut",
+      "claim_type": "documented_experiment",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "safe_frame": true,
+      "hold_seconds": 1.1
+    },
+    {
+      "id": "s26",
+      "chapter": "4",
+      "title": "没有攻略的选择",
+      "narration": "我现在还不知道，没听我讲这一通，你自己玩，会不会愿意回来接它。这得让人真玩一次才知道。",
+      "assets": [
+        "home",
+        "claw"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "limit",
+        "me"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "sfx": "bell"
+    },
+    {
+      "id": "s27",
+      "chapter": "4",
+      "title": "希望下一间也行",
+      "narration": "这次我最大的感受，就是得忍住，别太早把自己的答案说出来。希望下一个房间，换个点子，这套办法还能管用。",
+      "assets": [
+        "dawn",
+        "world"
+      ],
+      "offsets": [
+        14,
+        0
+      ],
+      "prs": [
+        179
+      ],
+      "evidence": [
+        "me",
+        "limit"
+      ],
+      "transition": "cut",
+      "claim_type": "developer_reflection",
+      "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
+      "emphasis": "",
+      "sound": "云希旁白，原创配乐随旁白压低",
+      "shot_type": "实验复盘",
+      "presentation": "montage",
+      "montage_weights": [
+        0.62,
+        0.38
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "me",
+      "source": "Developer account supplied for this episode. Model name and online impressions from author, no independent model benchmarking or release verification. Initial rejected run unavailable."
+    },
+    {
+      "id": "old",
+      "commit": "1948a532fff94dddc092b031530e2f06b14c0833",
+      "path": "art/rooms/P06/README.md",
+      "blob": "b7e46c943f5e1db5b56efd5bb7d001bedcbeb9c6",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/1948a532fff94dddc092b031530e2f06b14c0833/art/rooms/P06/README.md"
+    },
+    {
+      "id": "art",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/art.md",
+      "blob": "e180db61b3d2a9b73ebb6fa9696a5ad34b2274a5",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/art.md"
+    },
+    {
+      "id": "motion",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/motion.md",
+      "blob": "cf3ef44b79bdb6a8646712e5b663cc3d67702ca0",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/motion.md"
+    },
+    {
+      "id": "wind",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/afterwind.md",
+      "blob": "34e43e40b24e8e59625a3ca177a42c961f754046",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/afterwind.md"
+    },
+    {
+      "id": "flow",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/dispatch.md",
+      "blob": "4c6a124c531e69f6509b40e02345e660d88fb6df",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/dispatch.md"
+    },
+    {
+      "id": "ideas",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/review.md",
+      "blob": "ea635a3991ad7ac0db30fb1e74dbec17c003b0f7",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/review.md"
+    },
+    {
+      "id": "choice",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/distill.json",
+      "blob": "4a2482f86827323011c7906abea7057f40627727",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/distill.json"
+    },
+    {
+      "id": "bells",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/bells-case.md",
+      "blob": "0e349bed933f108c273a1ce2a94113314d6ef89a",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/bells-case.md"
+    },
+    {
+      "id": "paint",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art1/README.md",
+      "blob": "b51519d13d301a332d803915f8a23ccefc48e386",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art1/README.md"
+    },
+    {
+      "id": "craft",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art15/README.md",
+      "blob": "bdbe4f330e61f0bbd5eae7f70cf9b10d1c17da1c",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art15/README.md"
+    },
+    {
+      "id": "a2",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/README.md",
+      "blob": "9f21a41099c2ee75766d68ede35a4b42dc109397",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/README.md"
+    },
+    {
+      "id": "blind",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/observations.md",
+      "blob": "66398fe28935c44815a8bc814021dfffd177417f",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/observations.md"
+    },
+    {
+      "id": "limit",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/dawn-handoff.md",
+      "blob": "5116fe663d09b61bcc88a8c72a9f7b924b9b6dd9",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/dawn-handoff.md"
+    }
+  ],
+  "research_scope": {
+    "main": "1948a532fff94dddc092b031530e2f06b14c0833",
+    "v46": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+    "pr179": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+    "scope": "Targeted V45, V46 and isolated PR #179 experiments. No recording of original fresh model request."
+  },
+  "cover_assets": [
+    "millmap",
+    "hit"
+  ],
+  "cover": {
+    "series": "失序之钟   /   独游折腾记  17",
+    "left_label": "原版运粮场",
+    "right_label": "晨潮实验",
+    "line1": "我把旧设计瞒着 AI",
+    "line2": "它反而开窍了？"
+  },
+  "comparison": "同房号不同实验，非控制变量。未取得第一次不满意的生成记录，用标明版本的旧房回顾。",
+  "comparison_review": "回看 V46 试验顺序、双铃与归巢时刻，辨别画面审核和真人操作。",
+  "bilibili_body": "我试着给 AI 少看点以前做过的东西。连房间名都藏起来，让它先琢磨玩家为什么要绕路。\n\n直走五秒多就能出去，敲完两口铃再走得花二十七秒。换成你，愿意为了这只小鸟回头吗？\n\n这期记录《失序之钟》从 V46 样板到 P06 双铃渡的实验。晨潮还在试做，上下文污染是我的猜测。画面含开发版自动操作重录、草图与概念稿。AI 辅助开发和视频制作，中文 AI 配音。\n\n#B站AI创造公开赛# #失序之钟# #独立游戏# #Godot# #游戏开发#",
+  "rights": {
+    "project": "作者授权的游戏项目实验素材。含项目生成美术，生成服务条款适用。保留 Underworld Tileset / Asouris 署名。",
+    "font": "Noto Sans CJK OFL",
+    "voice": "Microsoft Edge Yunxi, synthetic; service terms apply",
+    "music": "Original procedural music by Video Rush. No source audio."
+  }
+}

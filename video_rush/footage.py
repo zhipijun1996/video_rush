@@ -18,6 +18,30 @@ def collect(repo, spec, output):
         collect_documents(spec['documents'],output.parent/'source-evidence'/'documents')
     for asset in spec['assets']:
         origin=asset.get('origin','git')
+        if origin == 'experiment_capture':
+            # Captures vary with the graphics driver. Bind this run's bytes to
+            # the pinned producer, never pretend the MP4 is a committed blob.
+            import shutil
+            root = (ROOT / 'build/recordings').resolve()
+            source = (root / asset['capture']).resolve()
+            if not source.is_relative_to(root) or source.suffix not in {'.mp4', '.png'}:
+                raise ValueError('Invalid experiment capture path')
+            if sha(source) != asset['sha256']:
+                raise ValueError('Experiment capture changed')
+            commit = asset['commit']
+            blob = git(repo, 'rev-parse', f"{commit}:{asset['path']}").strip()
+            if blob != asset['producer_blob']:
+                raise ValueError('Experiment producer mismatch')
+            dest = output / (asset['id'] + source.suffix)
+            if dest.parent != output:
+                raise ValueError('Invalid capture ID')
+            shutil.copyfile(source, dest)
+            obj = dict(asset, local_path=str(dest.resolve()),
+                       source_url=f"https://github.com/{spec['repository']}/blob/{commit}/{asset['path']}")
+            if dest.suffix == '.mp4':
+                obj['ffprobe'] = probe(dest)
+            collected.append(obj)
+            continue
         if origin=='archive':
             from .archive_media import collect as collect_archive
             collected.append(collect_archive(asset,spec['archives'][asset['archive_id']],output))
