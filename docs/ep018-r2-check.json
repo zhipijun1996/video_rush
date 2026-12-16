@@ -1,0 +1,77 @@
+{
+  "master_sha256": "19d26ec0509ac5019960aa389dfab217a4d2b51505c6ee92c0d618a5788ace5c",
+  "files": {
+    "review.mp4": {
+      "start": 0,
+      "end": 284.6,
+      "bytes": 6058943,
+      "sha256": "593cac0461a19dffefdac036c500ac3e862d7551ac98fccb41e0e9fd8e6985b8",
+      "frames": 5692
+    },
+    "part-1.mp4": {
+      "start": 0,
+      "end": 46.033333,
+      "bytes": 2511028,
+      "sha256": "ddecc158ffe676d0daffe34933a572d9f634f9b11f4a9c3061dd6be98d235e97",
+      "frames": 1381
+    },
+    "part-2.mp4": {
+      "start": 46.033333,
+      "end": 109.766667,
+      "bytes": 2747035,
+      "sha256": "3947d11a9067713c60b1528a4e4c7d609c7572b061be2abca9c9894bc92de6c7",
+      "frames": 1912
+    },
+    "part-3.mp4": {
+      "start": 109.766667,
+      "end": 173.433333,
+      "bytes": 2328890,
+      "sha256": "c5abb1227d2e5809f858344fa61718991277fe75a447d381796c7f7d1b6b05d6",
+      "frames": 1910
+    },
+    "part-4.mp4": {
+      "start": 173.433333,
+      "end": 231.466667,
+      "bytes": 2117983,
+      "sha256": "60019f606de9fa012ce62ff27af68bd0a2a55608f0c097a675477ac14615bac4",
+      "frames": 1741
+    },
+    "part-5.mp4": {
+      "start": 231.466667,
+      "end": 284.6,
+      "bytes": 2846822,
+      "sha256": "08d279a18f1aa5332b6dee01f6e151fb90807b4a9ba35025e742713b0c802a88",
+      "frames": 1594
+    }
+  },
+  "duration": 284.6,
+  "master_bytes": 61224572,
+  "technical": {
+    "exists_and_decodes": true,
+    "1920x1080": true,
+    "30fps": true,
+    "h264_yuv420p": true,
+    "aac_48k": true,
+    "duration_matches_brief": true,
+    "subtitles_in_bounds": true,
+    "subtitle_cues_do_not_overlap": true,
+    "action_labels_in_bounds": true,
+    "source_labels_in_bounds": true,
+    "audible_tts_signal": true,
+    "no_obvious_clipping": true,
+    "decoded_audio_duration_matches_timeline": true,
+    "requested_music_source_valid": true,
+    "sources_present_and_hash_match": true,
+    "document_sources_present_and_hash_match": true,
+    "no_long_black": true,
+    "no_unexpected_long_freeze": true,
+    "animated_diagrams_show_actual_motion": true
+  },
+  "structure": true,
+  "voice_segments": 27,
+  "max_voice_lag_ms": 5.0,
+  "minimum_voice_correlation": 0.9509,
+  "environment": "local",
+  "human_review": "pending",
+  "published": false
+}

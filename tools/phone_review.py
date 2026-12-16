@@ -19,7 +19,9 @@ def make(source, output, breaks):
     cuts = [points[key] for key in breaks]
     if not cuts or sorted(set(cuts)) != cuts or cuts[0] <= 0 or timeline['fps'] != 30:
         raise ValueError('Use increasing interior shot IDs on a 30fps timeline')
-    marks = ','.join(map(str, cuts))
+    frames = [round(t*30) for t in cuts]
+    marks = ','.join(map(str, frames))
+    keyframes = 'expr:' + '+'.join(f'eq(n,{frame})' for frame in frames)
     output.mkdir(parents=True, exist_ok=True)
     small = output/'review.mp4'
     opts = ['-map','0:v:0','-map','0:a:0','-c:v','libx264','-threads','3',
@@ -34,8 +36,8 @@ def make(source, output, breaks):
                     '-movflags','+faststart',small,
                     *opts,'-vf','scale=854:480:flags=lanczos,setsar=1',
                     '-b:v','370k','-maxrate','475k','-bufsize','700k','-b:a','72k','-ar','48000',
-                    '-force_key_frames',marks,'-f','segment','-segment_times',marks,
-                    '-segment_time_delta','0.01667','-reset_timestamps','1','-segment_start_number','1',
+                    '-bf','0','-force_key_frames',keyframes,'-f','segment','-segment_frames',marks,
+                    '-reset_timestamps','1','-segment_start_number','1',
                     '-segment_format_options','movflags=+faststart',output/'part-%d.mp4'],check=True)
     parts=[output/f'part-{i+1}.mp4' for i in range(len(cuts)+1)]
     result={'master_sha256':digest, 'files':{}}
