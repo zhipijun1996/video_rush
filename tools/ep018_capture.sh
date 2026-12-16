@@ -43,6 +43,7 @@ case "$1" in
     mkdir -p sunset/high/home
     export WIND_TEST=high WIND_FILM=$PWD/sunset/high XDG_DATA_HOME=$PWD/sunset/high/home GUNMAN_DATA_HOME=$PWD/sunset/high/home
     "$GODOT" --path sunset/project --audio-driver Dummy --disable-vsync --fixed-fps 60 --quit-after 4450 >sunset/high/log 2>&1
-    python tools/v46_afterwind/film.py sunset/high sunset/high.mp4
+    python tools/v46_afterwind/film.py sunset/high sunset/high.mp4 ||
+      python "$root/../../tools/ep018_silent_take.py" sunset/high sunset/high.mp4
     ;;
 esac

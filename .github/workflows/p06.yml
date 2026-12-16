@@ -1,4 +1,4 @@
-name: P06 narrated comparison (ep17)
+name: AI room workflow (ep17)
 on: workflow_dispatch
 permissions:
   contents: read
@@ -34,31 +34,39 @@ jobs:
       - name: Synthesize, edit and verify
         run: |
           for attempt in 1 2 3; do
-            python -m tools.ep018_job && exit 0
+            python -m tools.ep018_flow && exit 0
             sleep 5
           done
           exit 1
+      - name: Create small phone review files
+        run: python -m tools.phone_review build/episodes/ep018-r2 build/review-r2 s06 s12 s18 s23
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ep17-steps
+          path: build/review-r2/part-*.mp4
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-phone
-          path: build/phone-ep018/ep17.mp4
+          path: build/review-r2/review.mp4
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-master
-          path: build/episodes/ep018/final.mp4
+          path: build/episodes/ep018-r2/final.mp4
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-delivery
           path: |
-            build/episodes/ep018/*.json
-            build/episodes/ep018/*.md
-            build/episodes/ep018/*.ass
-            build/episodes/ep018/cover.png
-            build/episodes/ep018/final.mp4
-            build/episodes/ep018/source-evidence/
+            build/episodes/ep018-r2/*.json
+            build/episodes/ep018-r2/*.md
+            build/episodes/ep018-r2/*.ass
+            build/episodes/ep018-r2/cover.png
+            build/episodes/ep018-r2/final.mp4
+            build/episodes/ep018-r2/source-evidence/
           if-no-files-found: error
           retention-days: 30

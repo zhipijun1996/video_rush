@@ -1,0 +1,950 @@
+{
+  "schema_version": 2,
+  "episode": "ep018-r2",
+  "title": "做游戏，我为什么不让 AI 看完整份设计文档？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+  "title_candidates": [
+    "做游戏，我为什么不让 AI 看完整份设计文档？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+    "我让 AI 分头做关卡，还得防着它们互相剧透 | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】"
+  ],
+  "repository": "zhipijun1996/gunman-rush",
+  "asset_spec": "build/ep018-r2-assets.json",
+  "story_ids": [
+    "S_P06_DAWN"
+  ],
+  "voice": "zh-CN-YunxiaNeural",
+  "rate": "+13%",
+  "playback_speed": 1.03,
+  "display_chapters": true,
+  "target_duration": [
+    180,
+    300
+  ],
+  "game_audio_gain": 0,
+  "music_gain": 0.16,
+  "editorial_status": "source_checked_human_phone_review_pending",
+  "shots": [
+    {
+      "id": "s01",
+      "title": "要藏什么，要留什么",
+      "narration": "我现在让 AI 做关卡，先把旧地图藏起来。可到了验收，我还得专门找个助手，把原来的要求翻出来。为啥要折腾两遍？",
+      "chapter": "引子",
+      "assets": [
+        "grey",
+        "dawn"
+      ],
+      "offsets": [
+        1,
+        4
+      ],
+      "evidence": [
+        "me",
+        "dispatch",
+        "gate"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "做设计和做验收，能用同一份资料吗？",
+      "presentation": "montage"
+    },
+    {
+      "id": "s02",
+      "title": "试了新模型",
+      "narration": "GPT Astra 六点三出来，我刷到一堆漂亮的游戏。轮到我的失序之钟，怎么还是老样子？",
+      "chapter": "引子",
+      "assets": [
+        "mill",
+        "old"
+      ],
+      "offsets": [
+        0,
+        2
+      ],
+      "evidence": [
+        "me",
+        "art",
+        "old"
+      ],
+      "prs": [],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "",
+      "presentation": "montage"
+    },
+    {
+      "id": "s03",
+      "title": "两次尝试",
+      "narration": "单开实验，第四十六版的样板间，好看了，可关卡我不喜欢。接回原来的设计，我又不满意了。",
+      "chapter": "引子",
+      "assets": [
+        "high",
+        "road"
+      ],
+      "offsets": [
+        4,
+        7
+      ],
+      "evidence": [
+        "me",
+        "motion",
+        "wind"
+      ],
+      "prs": [],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "",
+      "presentation": "montage"
+    },
+    {
+      "id": "s04",
+      "title": "我的猜测",
+      "narration": "我怀疑是上下文污染。没法证明，但我发现，光是我自己出题，就有问题。",
+      "chapter": "引子",
+      "assets": [
+        "road"
+      ],
+      "offsets": [
+        13
+      ],
+      "evidence": [
+        "me",
+        "motion"
+      ],
+      "prs": [],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "上下文污染？还不能下结论"
+    },
+    {
+      "id": "s05",
+      "title": "把答案写进了题目",
+      "narration": "比方说，我告诉你，这儿是运粮场，有两杆秤，帮我重新设计。你脑子里是不是已经开始摆秤了？可我想让你想的，明明是玩家为什么愿意绕路。",
+      "chapter": "引子",
+      "assets": [
+        "old"
+      ],
+      "offsets": [
+        4
+      ],
+      "evidence": [
+        "me",
+        "old"
+      ],
+      "prs": [],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "运粮场、两杆秤……还缺什么？",
+      "action_labels": [
+        {
+          "start": 7.2,
+          "end": 11.8,
+          "text": "我真正想问的：玩家为什么愿意绕路？"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "我现在怎么做",
+      "narration": "我后来改的，就是这件事。把整个流程拆开，每一步，都重新决定谁该知道什么。",
+      "chapter": "出题",
+      "assets": [
+        "flow6"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram",
+      "sfx": "pop"
+    },
+    {
+      "id": "s07",
+      "title": "先拆需求",
+      "narration": "第一步，把需求拆开。什么必须保留？什么可以改？什么只是上次的做法？",
+      "chapter": "出题",
+      "assets": [
+        "flow7"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s08",
+      "title": "连战房举例",
+      "narration": "比如一间连战房。打完第一波，门还不能开，这是硬要求。想让人紧张，这是我的设想，可以商量。至于上次放了几只怪，站在哪儿，先藏起来。",
+      "chapter": "出题",
+      "assets": [
+        "flow8"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch",
+        "gate"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s09",
+      "title": "谁来派活",
+      "narration": "第二步，分工。我用子智能体，也就是 Subagent。主助手负责派活、收结果。不能自己画完图，再给自己打个满分。",
+      "chapter": "分工",
+      "assets": [
+        "flow9"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "entry",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s10",
+      "title": "让 Subagent 独立开工",
+      "narration": "每个设计师都新开一段对话，不继承我的聊天记录。拿一份流程，一个对应的技能，再加上这次非知道不可的事。缺哪条，就单独补哪条。",
+      "chapter": "分工",
+      "assets": [
+        "flow10"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "entry",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s11",
+      "title": "谁来记住整片区域",
+      "narration": "那谁来记住整个游戏？同一个区域，我尽量留着同一位创意总监。上一间刚让玩家忙得够呛，下一间是不是该让人喘口气？这就得有人记得。",
+      "chapter": "分工",
+      "assets": [
+        "high"
+      ],
+      "offsets": [
+        12
+      ],
+      "evidence": [
+        "dispatch",
+        "wind"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "同区尽量沿用一位创意总监"
+    },
+    {
+      "id": "s12",
+      "title": "要开几个方案",
+      "narration": "简单的房间，一稿就够了。拿不准的，开两稿、四稿。各自设计一整间，互相看不见。",
+      "chapter": "分工",
+      "assets": [
+        "flow12"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s13",
+      "title": "先看稿，不看说明",
+      "narration": "这是第六号房的四张原稿。你也可以试一下，先别听设计师解释。看一眼，你想往哪儿走？",
+      "chapter": "选稿",
+      "assets": [
+        "draft1",
+        "draft2",
+        "draft3",
+        "draft4"
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "ideas",
+        "choice"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "",
+      "presentation": "montage",
+      "hold_seconds": 1.2,
+      "sfx": "pop"
+    },
+    {
+      "id": "s14",
+      "title": "总监先封存初读",
+      "narration": "总监先把第一反应记下来，再看说明。要不然，作者一句，玩家自然会发现这里的暗道。完了，你已经知道有暗道了。",
+      "chapter": "选稿",
+      "assets": [
+        "flow14"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s15",
+      "title": "两路独评",
+      "narration": "多稿的时候，再请两个助手分头看。一个只看空间，站在角色的位置，看得见那个口吗？另一个推演玩法，跳空了怎么办？绕回来又能得到什么？",
+      "chapter": "选稿",
+      "assets": [
+        "flow15"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s16",
+      "title": "退回的是问题",
+      "narration": "总监选了四号，没让它照抄别人的亮点。只问原作者，我都走到头了，凭什么还想回去？让它带着问题，再改一轮。",
+      "chapter": "选稿",
+      "assets": [
+        "draft4",
+        "revise"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "evidence": [
+        "choice",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "为什么还想回来？",
+      "presentation": "montage",
+      "montage_weights": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "胜出后再给区域资料",
+      "narration": "胜出之后，才给设计师看区域设定，挑合适的机关。给早了，容易照着清单往里填。给晚了，隔壁房间刚玩过的东西，这儿又来一遍。",
+      "chapter": "选稿",
+      "assets": [
+        "mill",
+        "canal",
+        "high"
+      ],
+      "offsets": [
+        0,
+        0,
+        25
+      ],
+      "evidence": [
+        "art",
+        "wind",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "按需恢复设定，别把旧稿全塞回去",
+      "presentation": "montage"
+    },
+    {
+      "id": "s18",
+      "title": "先搭灰盒",
+      "narration": "然后先搭灰盒。就用这些色块，配上真正的角色和镜头，跑一遍。路线能不能走通，和第一次来的人能不能看懂，得分开验。",
+      "chapter": "审核",
+      "assets": [
+        "grey"
+      ],
+      "offsets": [
+        9
+      ],
+      "evidence": [
+        "bells",
+        "gate"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "能走通 ≠ 初见能看懂"
+    },
+    {
+      "id": "s19",
+      "title": "首遇和职责复核",
+      "narration": "所以我安排了两种看起来完全相反的审核。一个不许看攻略，只看玩家能看到的东西。另一个，碰上有硬要求的房间，必须把原始需求翻出来。",
+      "chapter": "审核",
+      "assets": [
+        "flow19"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "gate",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s20",
+      "title": "为什么缺一不可",
+      "narration": "打个比方，连战房改成了一条风景特别好的小路。盲审走得可开心了。只有看过题目的人才会问，我那两波怪呢？",
+      "chapter": "审核",
+      "assets": [
+        "flow20"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "gate",
+        "me"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s21",
+      "title": "新补上的检查",
+      "narration": "这也是我最近才补的。第七号房的实验，做出了引怪撞机关的玩法。可按现在的要求，还得单独验封场、换波和开门。样板能玩，不能直接算交差。",
+      "chapter": "审核",
+      "assets": [
+        "p07_01",
+        "p07_02",
+        "p07_revision"
+      ],
+      "offsets": [
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "gate",
+        "cross",
+        "verdict",
+        "brief7"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "P07 旧试作 ≠ 新要求已通过",
+      "presentation": "montage",
+      "action_labels": [
+        {
+          "start": 6.2,
+          "end": 12.8,
+          "text": "现在要另验：封场  /  换波  /  开门"
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "title": "退稿以后",
+      "narration": "退稿得写明白，哪一秒看错了什么，会让玩家怎么走。原作者改，换人再审。改了地形，受影响的结论就得重验。",
+      "chapter": "审核",
+      "assets": [
+        "flow22"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s23",
+      "title": "什么时候开画",
+      "narration": "等这一版灰盒过了独立审核，总监拍板，该我确认的也确认了，才开始细画。这样改个落脚点，就不用连着后面的半座磨坊一起拆。",
+      "chapter": "美术",
+      "assets": [
+        "flow23"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "gate",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s24",
+      "title": "把画风留给下一间",
+      "narration": "画风也得试。同一机位换四种画法，先找人，再找落脚点。定下晨潮以后，下一间房的美术就有了参照。",
+      "chapter": "美术",
+      "assets": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "paint",
+        "cross",
+        "verdict"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "",
+      "presentation": "montage",
+      "sfx": "pop"
+    },
+    {
+      "id": "s25",
+      "title": "把问题还给设计师",
+      "narration": "回到第六号房。总监问的那句，凭什么回头？最后有了个挺可爱的答案。看，篮子里有只小鸟。",
+      "chapter": "回看",
+      "assets": [
+        "birdgrey",
+        "grey",
+        "claw"
+      ],
+      "offsets": [
+        0,
+        12,
+        0
+      ],
+      "evidence": [
+        "bells",
+        "choice",
+        "a2"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "第一次来，为什么要回头？",
+      "rate": "+7%",
+      "presentation": "montage",
+      "montage_weights": [
+        0.2,
+        0.4,
+        0.4
+      ],
+      "safe_frame": true
+    },
+    {
+      "id": "s26",
+      "title": "归巢的答案",
+      "narration": "你可以走，也可以回来送它回家。但我刚才把答案告诉你了。所以，得换个没看过这段视频的人来试。",
+      "chapter": "回看",
+      "assets": [
+        "dawn"
+      ],
+      "offsets": [
+        24.5
+      ],
+      "evidence": [
+        "a2",
+        "limit"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "实验取材",
+      "emphasis": "",
+      "rate": "+7%",
+      "hold_seconds": 0.9,
+      "sfx": "bell"
+    },
+    {
+      "id": "s27",
+      "title": "我给自己的提醒",
+      "narration": "现在我给自己留了两句提醒。出题，别塞答案。验收，别忘了题目。希望下一间房，换一批助手，这套办法还能管用。",
+      "chapter": "回看",
+      "assets": [
+        "flow27"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch",
+        "me"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "作者体验与原因推测单列。连战小路是反例假设。P06 A2 为隔离实验，P07 试作早于最新职责检查。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏与原创钢琴，按口播压低音乐",
+      "shot_type": "流程动画",
+      "emphasis": "",
+      "rate": "+7%",
+      "presentation": "animated_diagram"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "me",
+      "source": "Developer account supplied for this episode. Model name and online impressions from author, no independent model benchmarking or release verification. Initial rejected run unavailable."
+    },
+    {
+      "id": "old",
+      "commit": "1948a532fff94dddc092b031530e2f06b14c0833",
+      "path": "art/rooms/P06/README.md",
+      "blob": "b7e46c943f5e1db5b56efd5bb7d001bedcbeb9c6",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/1948a532fff94dddc092b031530e2f06b14c0833/art/rooms/P06/README.md"
+    },
+    {
+      "id": "art",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/art.md",
+      "blob": "e180db61b3d2a9b73ebb6fa9696a5ad34b2274a5",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/art.md"
+    },
+    {
+      "id": "motion",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/motion.md",
+      "blob": "cf3ef44b79bdb6a8646712e5b663cc3d67702ca0",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/motion.md"
+    },
+    {
+      "id": "wind",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/afterwind.md",
+      "blob": "34e43e40b24e8e59625a3ca177a42c961f754046",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/afterwind.md"
+    },
+    {
+      "id": "flow",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/dispatch.md",
+      "blob": "4c6a124c531e69f6509b40e02345e660d88fb6df",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/dispatch.md"
+    },
+    {
+      "id": "ideas",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/review.md",
+      "blob": "ea635a3991ad7ac0db30fb1e74dbec17c003b0f7",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/review.md"
+    },
+    {
+      "id": "choice",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/distill.json",
+      "blob": "4a2482f86827323011c7906abea7057f40627727",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/distill.json"
+    },
+    {
+      "id": "bells",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/bells-case.md",
+      "blob": "0e349bed933f108c273a1ce2a94113314d6ef89a",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/bells-case.md"
+    },
+    {
+      "id": "paint",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art1/README.md",
+      "blob": "b51519d13d301a332d803915f8a23ccefc48e386",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art1/README.md"
+    },
+    {
+      "id": "craft",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art15/README.md",
+      "blob": "bdbe4f330e61f0bbd5eae7f70cf9b10d1c17da1c",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art15/README.md"
+    },
+    {
+      "id": "a2",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/README.md",
+      "blob": "9f21a41099c2ee75766d68ede35a4b42dc109397",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/README.md"
+    },
+    {
+      "id": "blind",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/observations.md",
+      "blob": "66398fe28935c44815a8bc814021dfffd177417f",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/observations.md"
+    },
+    {
+      "id": "limit",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/dawn-handoff.md",
+      "blob": "5116fe663d09b61bcc88a8c72a9f7b924b9b6dd9",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/dawn-handoff.md"
+    },
+    {
+      "id": "dispatch",
+      "path": "docs/project/dispatch.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "b9caf97278a6ce40905a2d10386003cf1e5483d1",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/docs/project/dispatch.md"
+    },
+    {
+      "id": "gate",
+      "path": "docs/project/grey_gate.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "10db89366e854315cb4d50af1421038759972296",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/docs/project/grey_gate.md"
+    },
+    {
+      "id": "cross",
+      "path": "experiments/crosswind/README.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "2d2033ef0cb9e31be3e36212886a3ce1ac3f5ca8",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/experiments/crosswind/README.md"
+    },
+    {
+      "id": "verdict",
+      "path": "experiments/crosswind/verdict.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "00c816d49d410ccb33c72e96dee34cb5231a26ba",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/experiments/crosswind/verdict.md"
+    },
+    {
+      "id": "brief7",
+      "path": "experiments/crosswind/study/contract.json",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "88e2933aba484926d68cb4a0364cefeb56f4bad3",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/experiments/crosswind/study/contract.json"
+    },
+    {
+      "id": "entry",
+      "path": "AGENTS.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "a35a14f9081cd371efa78eee24e5998eace04abd",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/AGENTS.md"
+    }
+  ],
+  "research_scope": {
+    "main": "1948a532fff94dddc092b031530e2f06b14c0833",
+    "v46": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+    "pr179": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+    "scope": "PR 179 method at latest inspected head. Previous Godot captures unchanged at their pinned commits.",
+    "workflow": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc"
+  },
+  "cover_assets": [
+    "draft4",
+    "ride"
+  ],
+  "cover": {
+    "series": "失序之钟  /  我的 AI 关卡工作流",
+    "left_label": "设计时藏答案",
+    "right_label": "验收时查原题",
+    "line1": "做游戏，为什么不让 AI",
+    "line2": "看完整份设计文档？"
+  },
+  "comparison": "同房号不同实验，非控制变量。未取得第一次不满意的生成记录，用标明版本的旧房回顾。",
+  "comparison_review": "重点是否落在信息分配、独立审核和返工的原因。P07 旧实验与新要求分开。",
+  "bilibili_body": "以前我把设定、想法、旧地图一股脑儿丢给 AI，生怕它少看一页。后来我发现，出题的时候，我已经把答案写进去了。\n\n这期聊聊我现在怎么用 Subagent 做关卡。谁该记住历史，谁要从空白开始？为什么看过攻略的人不能做首遇测试，而复核需求的人又必须读原文？\n\n用《失序之钟》的 P06 和 P07 举例。上下文污染是我的猜测，这套流程还在试。画面包含自动操作重录、匿名草图与流程示意，AI 辅助开发和制作，中文 AI 配音。\n\n#B站AI创造公开赛# #失序之钟# #独立游戏# #游戏开发# #Godot#",
+  "rights": {
+    "project": "作者授权的游戏项目实验素材。含项目生成美术，生成服务条款适用。保留 Underworld Tileset / Asouris 署名。",
+    "font": "Noto Sans CJK OFL",
+    "voice": "Microsoft Edge Yunxi, synthetic; service terms apply",
+    "music": "Original procedural music by Video Rush. No source audio."
+  },
+  "pitch": "-7Hz"
+}

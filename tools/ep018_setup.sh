@@ -15,7 +15,7 @@ if [[ ! -d game/.git ]]; then
   git init -q game
   git -C game remote add origin https://github.com/zhipijun1996/gunman-rush.git
 fi
-for rev in "$pr" "$v" "$main"; do
+for rev in 61e796acfcddeb0f3e9699369dd6ffd665aa2edc "$pr" "$v" "$main"; do
   git -C game cat-file -e "$rev^{commit}" 2>/dev/null || git -C game fetch -q --depth=1 origin "$rev"
 done
 git -C game diff --exit-code "$pr" "$main" -- production art/rooms/P06 art/rooms/plains_intro
