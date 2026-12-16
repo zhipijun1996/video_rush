@@ -196,13 +196,16 @@ def encode_montage(shot, assets, out, log, *, threads=4):
     for span in spans:
         i = span['index']
         path = Path(assets[span['asset']]['local_path'])
+        # Decode a large still only once, then hold its scaled frame.
+        hold = ''
         if path.suffix.lower() in {'.mp4', '.webm', '.avi'}:
             offset = shot.get('offsets', [0] * len(spans))[i]
             if duration(path) < offset + span['frames'] / FPS - .02:
                 raise ValueError(f'{path.name} has insufficient footage; no silent looping allowed')
             args += ['-ss', str(offset), '-i', str(path)]
         else:
-            args += ['-loop', '1', '-framerate', '30', '-i', str(path)]
+            args += ['-framerate', '30', '-i', str(path)]
+            hold = f'tpad=stop_mode=clone:stop={span["frames"]},'
         crops=shot.get('crop_rects',[None]*len(spans))
         if len(crops)!=len(spans):
             raise ValueError('Montage crop rectangles must match the cuts')
@@ -212,7 +215,7 @@ def encode_montage(shot, assets, out, log, *, threads=4):
                  'scale=1920:1080:force_original_aspect_ratio=decrease,'
                  'pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x0d1724')
         filters.append(f'[{i}:v]{crop_filter(crops[i],path)}{framing},setsar=1,'
-                       f'fps=30,trim=end_frame={span["frames"]},setpts=PTS-STARTPTS[seg{i}]')
+                       f'{hold}fps=30,trim=end_frame={span["frames"]},setpts=PTS-STARTPTS[seg{i}]')
     joined = ''.join(f'[seg{i}]' for i in range(len(spans)))
     final = (joined + f'concat=n={len(spans)}:v=1:a=0,'
              'drawbox=x=0:y=0:w=iw:h=100:color=0x0d1724@0.88:t=fill,'

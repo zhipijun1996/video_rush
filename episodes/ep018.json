@@ -11,9 +11,9 @@
   "story_ids": [
     "S_P06_DAWN"
   ],
-  "voice": "zh-CN-YunxiNeural",
-  "rate": "+5%",
-  "playback_speed": 1.02,
+  "voice": "zh-CN-YunxiaNeural",
+  "rate": "+11%",
+  "playback_speed": 1.01,
   "display_chapters": false,
   "target_duration": [
     180,
@@ -27,14 +27,14 @@
       "id": "s01",
       "chapter": "1",
       "title": "两版 P06",
-      "narration": "这两版，都是失序之钟的第六号房间。左边沿用了旧设计。右边，开工时我连房间名都没告诉它。你更想玩哪个？",
+      "narration": "这两版，都是失序之钟的第六号房间。左边，沿用了旧设计。右边呢？开工的时候，我连房间名都没告诉它。你更想玩哪个？",
       "assets": [
         "old",
         "dawn"
       ],
       "offsets": [
-        3,
-        11
+        2,
+        10
       ],
       "prs": [
         179
@@ -48,7 +48,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "同一房号，你选哪版？",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "display_source": "左   V45 原版       /       右   P06 晨潮实验     ·     重录，非同路线",
       "presentation": "split"
@@ -57,7 +57,7 @@
       "id": "s02",
       "chapter": "1",
       "title": "看别人做游戏",
-      "narration": "最近，刷到网上一堆特别漂亮的游戏。看得我手痒，赶紧拿新出的 GPT Astra 六点三，试了试我的失序之钟。",
+      "narration": "最近，GPT Astra 六点三出了。网上一刷，全是特别漂亮的游戏。看得我也手痒了。",
       "assets": [
         "mill",
         "canal",
@@ -77,15 +77,16 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "GPT Astra 6.3",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
-      "presentation": "montage"
+      "presentation": "montage",
+      "rate": "+13%"
     },
     {
       "id": "s03",
       "chapter": "1",
       "title": "先做好一间",
-      "narration": "也不贪心。三百多个房间，你先给我做好一个。结果一看，嗯，还是我熟悉的那个味儿。",
+      "narration": "我也不贪心。三百多间房，你先给我做好一间。结果一看，嗯，还是那个味儿。",
       "assets": [
         "old"
       ],
@@ -101,14 +102,14 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "三百多间，先试一间",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘"
     },
     {
       "id": "s04",
       "chapter": "1",
       "title": "熟悉的味道",
-      "narration": "我就想，会不会是以前那堆破烂，我自己舍不得删，它还以为那是我的审美？",
+      "narration": "我就想啊，会不会是以前那堆破烂，我自己舍不得删，它还以为那是我的审美？",
       "assets": [
         "millmap"
       ],
@@ -124,14 +125,15 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "旧设计，会不会成了标准答案？",
-      "sound": "云希旁白，原创配乐随旁白压低",
-      "shot_type": "实验复盘"
+      "sound": "云夏旁白，原创钢琴随对白压低",
+      "shot_type": "实验复盘",
+      "rate": "+13%"
     },
     {
       "id": "s05",
       "chapter": "1",
       "title": "独立样板",
-      "narration": "于是我单独开了实验分支，做了第四十六版的样板间。你看这版，麦田，磨坊，远处的钟楼。哎，这个味儿对了。",
+      "narration": "于是我单独开了个分支，做了第四十六版的样板间。你看这片麦田，还有后面的磨坊。哎，这个味儿对了！",
       "assets": [
         "high"
       ],
@@ -147,7 +149,7 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "V46  /  风歇之时",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "sfx": "pop"
     },
@@ -155,7 +157,7 @@
       "id": "s06",
       "chapter": "1",
       "title": "下次想走哪边",
-      "narration": "可真让我玩呢？上面能走，下面也能走。我自己看着画面，想的是这风车真好看。至于下一趟想走哪条路，我没什么念想。",
+      "narration": "但这关，我还是不太喜欢。上面能走，下面也能走。可玩完一遍，我压根儿就没想过，再回来试试另一条路。",
       "assets": [
         "high"
       ],
@@ -171,8 +173,9 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
-      "shot_type": "实验复盘"
+      "sound": "云夏旁白，原创钢琴随对白压低",
+      "shot_type": "实验复盘",
+      "rate": "+13%"
     },
     {
       "id": "s07",
@@ -194,7 +197,7 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "V46  /  运粮场跨房试装",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘"
     },
     {
@@ -220,7 +223,7 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "我的猜测：上下文污染",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage"
     },
@@ -244,8 +247,9 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "先想到了秤，还是先想到了玩法？",
-      "sound": "云希旁白，原创配乐随旁白压低",
-      "shot_type": "实验复盘"
+      "sound": "云夏旁白，原创钢琴随对白压低",
+      "shot_type": "实验复盘",
+      "rate": "+13%"
     },
     {
       "id": "s10",
@@ -269,7 +273,7 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "animated_diagram"
     },
@@ -295,15 +299,16 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
-      "presentation": "animated_diagram"
+      "presentation": "animated_diagram",
+      "rate": "+13%"
     },
     {
       "id": "s12",
       "chapter": "2",
       "title": "谁该知道什么",
-      "narration": "我把活拆开，交给不同的 AI 助手，也就是 Subagent。主助手负责派活。每个新助手，只拿自己这一步用得着的资料。",
+      "narration": "我就把活儿拆开，交给不同的 AI 助手，也就是 Subagent。主助手负责派活。每次新开一个对话，只带这一步用得上的资料。",
       "assets": [
         "roles"
       ],
@@ -320,7 +325,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "animated_diagram"
     },
@@ -346,7 +351,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "animated_diagram"
     },
@@ -378,10 +383,11 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "先不看说明，第一眼想去哪儿？",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
-      "sfx": "pop"
+      "sfx": "pop",
+      "rate": "+13%"
     },
     {
       "id": "s15",
@@ -407,7 +413,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "action_labels": [
@@ -421,7 +427,8 @@
           "end": 11.8,
           "text": "玩法顾问   /   值得去吗？"
         }
-      ]
+      ],
+      "rate": "+13%"
     },
     {
       "id": "s16",
@@ -448,7 +455,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "04  /  改一轮，再接回区域设定",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "montage_weights": [
@@ -479,7 +486,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘"
     },
     {
@@ -489,11 +496,15 @@
       "narration": "这一跑，有个问题特别扎心。直接往右，五秒多，出去了。绕一大圈，敲两口铃，再从高处出去，二十七秒。",
       "assets": [
         "direct",
+        "chase",
+        "chase",
         "chase"
       ],
       "offsets": [
         0,
-        1
+        6.15,
+        15.58,
+        25.05
       ],
       "prs": [
         179
@@ -505,25 +516,28 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "montage_weights": [
-        0.47,
-        0.53
+        166,
+        53,
+        48,
+        51
       ],
       "action_labels": [
         {
           "start": 0.1,
-          "end": 5.1,
+          "end": 5.52,
           "text": "直走    约 5.6 秒"
         },
         {
-          "start": 5.3,
-          "end": 10.7,
+          "start": 5.55,
+          "end": 10.42,
           "text": "双铃高路    约 27 秒  ·  节选"
         }
-      ]
+      ],
+      "rate": "+13%"
     },
     {
       "id": "s19",
@@ -534,7 +548,7 @@
         "chase"
       ],
       "offsets": [
-        16
+        18.4
       ],
       "prs": [
         179
@@ -547,8 +561,9 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "多花了约 21 秒",
-      "sound": "云希旁白，原创配乐随旁白压低",
-      "shot_type": "实验复盘"
+      "sound": "云夏旁白，原创钢琴随对白压低",
+      "shot_type": "实验复盘",
+      "rate": "+13%"
     },
     {
       "id": "s20",
@@ -573,14 +588,16 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "safe_frame": true,
       "montage_weights": [
         0.45,
         0.55
-      ]
+      ],
+      "rate": "+6%",
+      "pitch": "-9Hz"
     },
     {
       "id": "s21",
@@ -609,7 +626,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "你先看到了谁？",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "sfx": "pop"
@@ -639,7 +656,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage"
     },
@@ -665,10 +682,12 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "P06  /  晨潮  A2",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "safe_frame": true,
-      "sfx": "bell"
+      "sfx": "bell",
+      "rate": "+6%",
+      "pitch": "-9Hz"
     },
     {
       "id": "s24",
@@ -694,7 +713,7 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "safe_frame": true,
@@ -707,12 +726,12 @@
       "id": "s25",
       "chapter": "4",
       "title": "送它回家",
-      "narration": "等两边的铃都敲完，再回到井口。上篮子，陪它坐一趟。到站还不算，得自己跳到鸟巢旁边。好，回家了。",
+      "narration": "两边的铃，都敲完了。回到井口，来，上篮子。陪它坐一趟。到站还不算，得自己跳到鸟巢旁边。好，回家了。",
       "assets": [
         "dawn"
       ],
       "offsets": [
-        22.8
+        21.55
       ],
       "prs": [
         179
@@ -725,10 +744,12 @@
       "claim_type": "documented_experiment",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
-      "safe_frame": true,
-      "hold_seconds": 1.1
+      "safe_frame": false,
+      "hold_seconds": 0.75,
+      "rate": "+6%",
+      "pitch": "-9Hz"
     },
     {
       "id": "s26",
@@ -754,10 +775,12 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
-      "sfx": "bell"
+      "sfx": "bell",
+      "rate": "+6%",
+      "pitch": "-9Hz"
     },
     {
       "id": "s27",
@@ -769,7 +792,7 @@
         "world"
       ],
       "offsets": [
-        14,
+        14.6,
         0
       ],
       "prs": [
@@ -783,13 +806,15 @@
       "claim_type": "developer_reflection",
       "fact_check": "不同任务的试验对照。感受与原因推测来自作者，自动输入及 AI 读图不代表真人体验。",
       "emphasis": "",
-      "sound": "云希旁白，原创配乐随旁白压低",
+      "sound": "云夏旁白，原创钢琴随对白压低",
       "shot_type": "实验复盘",
       "presentation": "montage",
       "montage_weights": [
         0.62,
         0.38
-      ]
+      ],
+      "rate": "+6%",
+      "pitch": "-9Hz"
     }
   ],
   "evidence": [
@@ -914,5 +939,6 @@
     "font": "Noto Sans CJK OFL",
     "voice": "Microsoft Edge Yunxi, synthetic; service terms apply",
     "music": "Original procedural music by Video Rush. No source audio."
-  }
+  },
+  "pitch": "-7Hz"
 }
