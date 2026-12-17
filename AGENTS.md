@@ -4,7 +4,9 @@ Latest user posting preference (2026-11-06): no Git hosting/Pages websites in au
 
 Video Rush owns production code, stories, skills and edit rules. `gunman-rush` is an external **read-only** source. Never edit, import inside, checkout, reset, commit or push that source repo. Run old game versions only in `build/recordings/` archives. User instructions override these local defaults.
 
-For natural language video requests, invoke the four local skills in sequence. The Codex host does research/creative direction; the Python CLI performs deterministic synthesis/rendering. An unknown topic producing a director brief is not a finished video. Continue authoring its JSON specs yourself, then run produce; do not ask the phone-only user to edit JSON.
+For narrated videos, including recuts, present the full proposed spoken script in chat for user review first. Stop before voice production, scoring, shot editing, rendering or dispatching a render workflow until the user approves the script. Revision feedback alone is not approval. Present substantive rewrites for approval again. Keep publication permission separate. This supersedes any conflicting instruction to proceed automatically.
+
+For natural language video requests, invoke the four local skills in sequence across the review boundary (research and direction first, footage and production after approval). The Codex host does research/creative direction; the Python CLI performs deterministic synthesis/rendering. An unknown topic producing a director brief is not a finished video. Continue authoring its JSON specs yourself, then run produce; do not ask the phone-only user to edit JSON.
 
 - `.agents/skills/history-researcher/SKILL.md`
 - `.agents/skills/video-director/SKILL.md`
