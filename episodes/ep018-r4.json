@@ -1,0 +1,713 @@
+{
+  "schema_version": 2,
+  "episode": "ep018-r4",
+  "title": "别再给 AI 喂那么多上下文了！我是怎么逼出 Astra 6.3 创造力的？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+  "title_candidates": [
+    "别再给 AI 喂那么多上下文了！我是怎么逼出 Astra 6.3 创造力的？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】",
+    "同一个 Astra 6.3，怎么让它想出四种玩法？ | 【失序之钟】独游折腾记 ep17【B站AI创造公开赛】"
+  ],
+  "repository": "zhipijun1996/gunman-rush",
+  "asset_spec": "build/ep018-r4-assets.json",
+  "story_ids": [
+    "S_P06_DAWN"
+  ],
+  "voice": "zh-CN-YunxiaNeural",
+  "rate": "+13%",
+  "playback_speed": 1.08,
+  "display_chapters": true,
+  "target_duration": [
+    110,
+    120
+  ],
+  "game_audio_gain": 0,
+  "music_gain": 0.215,
+  "editorial_status": "source_checked_human_phone_review_pending",
+  "shots": [
+    {
+      "id": "s01",
+      "narration": "Astra 六点三 刚出，网上一堆人晒 AI 做的游戏。我也让它给《失序之钟》做间房。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "用新模型做一间房",
+      "chapter": "实验",
+      "assets": [
+        "canal",
+        "station",
+        "old"
+      ],
+      "offsets": [
+        0,
+        0,
+        1
+      ],
+      "evidence": [
+        "me",
+        "art",
+        "old"
+      ],
+      "prs": [],
+      "fact_check": "作者体验和猜测，不作因果推断。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "emphasis": "Astra 6.3 能给我什么新点子？",
+      "presentation": "montage",
+      "montage_weights": [
+        2,
+        2,
+        3.7
+      ]
+    },
+    {
+      "id": "s02",
+      "narration": "怎么又是老样子？",
+      "rate": "+10%",
+      "pitch": "-7Hz",
+      "title": "回看旧版",
+      "chapter": "实验",
+      "assets": [
+        "old"
+      ],
+      "offsets": [
+        4.7
+      ],
+      "evidence": [
+        "old",
+        "me"
+      ],
+      "prs": [],
+      "fact_check": "作者体验和猜测，不作因果推断。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材"
+    },
+    {
+      "id": "s03",
+      "narration": "单开实验，V 四十六 的样板间挺漂亮，可玩起来我不喜欢。把原来的设计加回来，又绕回去了。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "画面和玩法",
+      "chapter": "实验",
+      "assets": [
+        "high",
+        "road"
+      ],
+      "offsets": [
+        9,
+        5
+      ],
+      "evidence": [
+        "me",
+        "wind",
+        "motion"
+      ],
+      "prs": [],
+      "fact_check": "作者体验和猜测，不作因果推断。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "presentation": "montage",
+      "montage_weights": [
+        4.75,
+        3.45
+      ]
+    },
+    {
+      "id": "s04",
+      "narration": "我怀疑，旧地图给得太早，等于告诉它，就照着这个改。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "我的猜测",
+      "chapter": "实验",
+      "assets": [
+        "millmap"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "me",
+        "old"
+      ],
+      "prs": [],
+      "fact_check": "作者体验和猜测，不作因果推断。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "emphasis": "旧设计会限制新想法吗？",
+      "safe_frame": true
+    },
+    {
+      "id": "s05",
+      "narration": "那怎么把 Astra 的创造力用起来？我试了个办法，先发散，再收束。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "设计流程",
+      "chapter": "发散",
+      "assets": [
+        "mind5"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "me",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s06",
+      "narration": "拿第六间房举例。玩家明明能一路走到出口，怎么让他自己想绕远路？",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "已经能出去，为什么绕路？",
+      "chapter": "发散",
+      "assets": [
+        "world",
+        "direct"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "evidence": [
+        "me",
+        "bells"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "presentation": "montage",
+      "montage_weights": [
+        1.6,
+        4.4
+      ]
+    },
+    {
+      "id": "s07",
+      "narration": "我让主助手从项目里挑出几样东西。房间多大，门在哪儿，玩家会什么。旧图、机关清单、之前聊过的点子，先收起来。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "隔离上下文",
+      "chapter": "发散",
+      "assets": [
+        "mind7"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch",
+        "entry"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s08",
+      "narration": "然后开四个子助手，各自从空白对话开始，独立设计一整间房。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "四个独立会话",
+      "chapter": "发散",
+      "assets": [
+        "mind8"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "ideas",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s09",
+      "narration": "在同一个对话里说“再来三版”，第一版很容易就成了参考图。我想让它从头想四次。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "四张匿名草图",
+      "chapter": "发散",
+      "assets": [
+        "draft1",
+        "draft2",
+        "draft3",
+        "draft4"
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "ideas",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "safe_frame": true,
+      "presentation": "montage",
+      "montage_weights": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s10",
+      "narration": "可四个人放开了想，怎么保证做出来还像同一个游戏？",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "谁来做取舍？",
+      "chapter": "收束",
+      "assets": [
+        "mind10"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s11",
+      "narration": "所以，设计师得忘，总监得记。我让同一个 AI 管一整个区域。上间房刚爬完一座塔，这间又爬？单看挺好，连起来就重复了。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "同一区域保留记忆",
+      "chapter": "收束",
+      "assets": [
+        "mind11"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "me",
+        "dispatch"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s12",
+      "narration": "我还把选稿顺序写进了 Skill。先看没字的草图，记下第一眼想往哪儿走，再看玩法说明。",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "先看图，再读说明",
+      "chapter": "收束",
+      "assets": [
+        "mind12"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "dispatch",
+        "choice"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "动态思维导图",
+      "presentation": "animated_diagram"
+    },
+    {
+      "id": "s13",
+      "narration": "作者都告诉我暗道在哪儿了，我还怎么判断它好不好找？",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "第一眼往哪走？",
+      "chapter": "收束",
+      "assets": [
+        "draft2"
+      ],
+      "offsets": [
+        0
+      ],
+      "evidence": [
+        "ideas",
+        "me"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "safe_frame": true
+    },
+    {
+      "id": "s14",
+      "narration": "四号稿用滚落的小珠子引人往上爬。总监追问了一句，爬到头了，凭什么还想回来？",
+      "rate": "+13%",
+      "pitch": "-7Hz",
+      "title": "从发现到回头",
+      "chapter": "P06",
+      "assets": [
+        "draft4",
+        "revise"
+      ],
+      "offsets": [
+        0,
+        0
+      ],
+      "evidence": [
+        "ideas",
+        "choice"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "safe_frame": true,
+      "presentation": "montage",
+      "montage_weights": [
+        4,
+        3.4
+      ]
+    },
+    {
+      "id": "s15",
+      "narration": "带着这个问题，再把风铃平原的设定交给原作者。先搭灰盒，换个没看过答案的助手试玩，改顺了再做美术。",
+      "rate": "+10%",
+      "pitch": "-7Hz",
+      "title": "把想法放进游戏",
+      "chapter": "P06",
+      "assets": [
+        "grey",
+        "chase",
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "offsets": [
+        3,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "bells",
+        "blind",
+        "paint",
+        "gate"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "presentation": "montage",
+      "montage_weights": [
+        4,
+        3.1,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "id": "s16",
+      "narration": "最后有了这只小鸟。你可以直接出门，也可以敲响两边的铃，折回来送它回家。",
+      "rate": "+10%",
+      "pitch": "-7Hz",
+      "title": "双铃渡 · 归巢",
+      "chapter": "P06",
+      "assets": [
+        "dawn",
+        "dawn",
+        "dawn",
+        "dawn"
+      ],
+      "offsets": [
+        0.45,
+        8.65,
+        23.35,
+        24.9
+      ],
+      "evidence": [
+        "bells",
+        "a2"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "documented_method_or_example",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "presentation": "montage",
+      "montage_weights": [
+        3.3,
+        0.97,
+        1.03,
+        1.87
+      ]
+    },
+    {
+      "id": "s17",
+      "narration": "这次我管住了自己，只出题，没把答案也写上去。希望下一间也能给我惊喜。",
+      "rate": "+10%",
+      "pitch": "-7Hz",
+      "title": "下一间房见",
+      "chapter": "P06",
+      "assets": [
+        "dawn"
+      ],
+      "offsets": [
+        26.766667
+      ],
+      "evidence": [
+        "me",
+        "bells",
+        "a2"
+      ],
+      "prs": [
+        179
+      ],
+      "fact_check": "PR 179 流程解读。爬塔与暗道是假设，归巢为实验，非真人验收。",
+      "claim_type": "developer_reflection",
+      "transition": "cut",
+      "sound": "云夏配音，V45 家园曲随人声压低",
+      "shot_type": "项目取材",
+      "hold_seconds": 0.68
+    }
+  ],
+  "evidence": [
+    {
+      "id": "me",
+      "source": "Developer account supplied for this episode. Model name and online impressions from author, no independent model benchmarking or release verification. Initial rejected run unavailable."
+    },
+    {
+      "id": "old",
+      "commit": "1948a532fff94dddc092b031530e2f06b14c0833",
+      "path": "art/rooms/P06/README.md",
+      "blob": "b7e46c943f5e1db5b56efd5bb7d001bedcbeb9c6",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/1948a532fff94dddc092b031530e2f06b14c0833/art/rooms/P06/README.md"
+    },
+    {
+      "id": "art",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/art.md",
+      "blob": "e180db61b3d2a9b73ebb6fa9696a5ad34b2274a5",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/art.md"
+    },
+    {
+      "id": "motion",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/motion.md",
+      "blob": "cf3ef44b79bdb6a8646712e5b663cc3d67702ca0",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/motion.md"
+    },
+    {
+      "id": "wind",
+      "commit": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+      "path": "docs/project/worklines/v46/afterwind.md",
+      "blob": "34e43e40b24e8e59625a3ca177a42c961f754046",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda/docs/project/worklines/v46/afterwind.md"
+    },
+    {
+      "id": "flow",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/dispatch.md",
+      "blob": "4c6a124c531e69f6509b40e02345e660d88fb6df",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/dispatch.md"
+    },
+    {
+      "id": "ideas",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/review.md",
+      "blob": "ea635a3991ad7ac0db30fb1e74dbec17c003b0f7",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/review.md"
+    },
+    {
+      "id": "choice",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/space2/study/distill.json",
+      "blob": "4a2482f86827323011c7906abea7057f40627727",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/space2/study/distill.json"
+    },
+    {
+      "id": "bells",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/bells-case.md",
+      "blob": "0e349bed933f108c273a1ce2a94113314d6ef89a",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/bells-case.md"
+    },
+    {
+      "id": "paint",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art1/README.md",
+      "blob": "b51519d13d301a332d803915f8a23ccefc48e386",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art1/README.md"
+    },
+    {
+      "id": "craft",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art15/README.md",
+      "blob": "bdbe4f330e61f0bbd5eae7f70cf9b10d1c17da1c",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art15/README.md"
+    },
+    {
+      "id": "a2",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/README.md",
+      "blob": "9f21a41099c2ee75766d68ede35a4b42dc109397",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/README.md"
+    },
+    {
+      "id": "blind",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "experiments/art2/observations.md",
+      "blob": "66398fe28935c44815a8bc814021dfffd177417f",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/experiments/art2/observations.md"
+    },
+    {
+      "id": "limit",
+      "commit": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+      "path": "docs/project/worklines/autonomy/dawn-handoff.md",
+      "blob": "5116fe663d09b61bcc88a8c72a9f7b924b9b6dd9",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/a429bcb0d7a31e732eb888b40a1231be0801e5e3/docs/project/worklines/autonomy/dawn-handoff.md"
+    },
+    {
+      "id": "dispatch",
+      "path": "docs/project/dispatch.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "b9caf97278a6ce40905a2d10386003cf1e5483d1",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/docs/project/dispatch.md"
+    },
+    {
+      "id": "gate",
+      "path": "docs/project/grey_gate.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "10db89366e854315cb4d50af1421038759972296",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/docs/project/grey_gate.md"
+    },
+    {
+      "id": "entry",
+      "path": "AGENTS.md",
+      "commit": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc",
+      "blob": "a35a14f9081cd371efa78eee24e5998eace04abd",
+      "url": "https://github.com/zhipijun1996/gunman-rush/blob/61e796acfcddeb0f3e9699369dd6ffd665aa2edc/AGENTS.md"
+    }
+  ],
+  "research_scope": {
+    "main": "1948a532fff94dddc092b031530e2f06b14c0833",
+    "v46": "358d2877e7d40f4ec8c764b10a1aaebc4e0ffeda",
+    "pr179": "a429bcb0d7a31e732eb888b40a1231be0801e5e3",
+    "scope": "PR 179 method at latest inspected head. Previous Godot captures unchanged at their pinned commits.",
+    "workflow": "61e796acfcddeb0f3e9699369dd6ffd665aa2edc"
+  },
+  "cover_assets": [
+    "draft4",
+    "ride"
+  ],
+  "cover": {
+    "series": "失序之钟  /  Astra 6.3 关卡实验",
+    "left_label": "独立构思",
+    "right_label": "实机试作",
+    "line1": "我把旧地图藏起来",
+    "line2": "AI 反而更有创意？"
+  },
+  "comparison": "同房号不同实验，非控制变量。未取得第一次不满意的生成记录，用标明版本的旧房回顾。",
+  "comparison_review": "隔离上下文是作者的尝试。P06 是实验，试玩经验与真人体验分开。",
+  "bilibili_body": "让 AI 从头想四次，和在一个对话里说「再来三版」，有什么区别？\n\n我给《失序之钟》试了一套关卡设计流程。让四个助手各画一整间房，再让记得整个区域的总监选稿。最后，看看风铃平原这只小鸟能不能让你掉头回来。\n\n上下文对创意的影响是个人猜测。含项目草图、流程示意和实验版本自动操作重录。AI 辅助开发和制作，中文 AI 配音。配乐为游戏家园曲 The Kindred Hearth。\n\n#B站AI创造公开赛# #失序之钟# #独立游戏# #游戏开发# #Godot#",
+  "rights": {
+    "project": "作者授权的游戏项目实验素材。含项目生成美术，生成服务条款适用。保留 Underworld Tileset / Asouris 署名。",
+    "font": "Noto Sans CJK OFL",
+    "voice": "Microsoft Edge YunxiaNeural, synthetic; service terms apply",
+    "music": "用户提供并指定本期使用 V45 家园曲 The Kindred Hearth。无单独公开商用许可记录，不推定作者或其他用途。"
+  },
+  "pitch": "-7Hz",
+  "music_asset": {
+    "path": "build/ep17-home.mp3",
+    "commit": "1948a532fff94dddc092b031530e2f06b14c0833",
+    "source_path": "production/assets/audio/bgm/the_kindred_hearth.mp3",
+    "sha256": "530502f6dd825d6fb5168454240d4ac3d68c63b701f6202b169c15c11a073896",
+    "license_status": "用户提供并指定本期使用 V45 家园曲 The Kindred Hearth。无单独公开商用许可记录，不推定作者或其他用途。"
+  },
+  "caption_spellings": {
+    "Astra 六点三,": "Astra 6.3 ",
+    "V 四十六,": "V46 ",
+    "Astra 六点三": "Astra 6.3",
+    "V 四十六": "V46"
+  }
+}

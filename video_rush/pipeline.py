@@ -185,6 +185,10 @@ def _produce(spec_path, repo, *, output=None, backend='edge', piper_model=None, 
             boundaries=audio.with_suffix('.raw.boundaries.jsonl')
             metadata=[json.loads(line) for line in boundaries.read_text().splitlines()] if backend=='edge' and boundaries.exists() else []
             cues,x['subtitle_alignment']=narration_cues(s['narration'],metadata,t,spoken,speed,s.get('subtitle_mode','sentence'))
+            # Keep speech-friendly pronunciations in TTS and brand spelling on screen.
+            for cue in cues:
+                for spoken_form,screen_form in spec.get('caption_spellings',{}).items():
+                    cue['text']=cue['text'].replace(spoken_form,screen_form)
             x['cues']=cues;shots.append(x);t+=d
         timeline={'fps':30,'width':1920,'height':1080,'duration':round(t,6),'shots':shots,'music':music,'music_license':music_license,'display_chapters':spec.get('display_chapters',True)}
         write(output/'storyboard.json',timeline);ass_file(output/'subtitles.ass',timeline)

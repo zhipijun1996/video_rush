@@ -34,39 +34,39 @@ jobs:
       - name: Synthesize, edit and verify
         run: |
           for attempt in 1 2 3; do
-            python -m tools.ep018_flow && exit 0
+            python -m tools.ep018_mind && exit 0
             sleep 5
           done
           exit 1
       - name: Create small phone review files
-        run: python -m tools.phone_review build/episodes/ep018-r2 build/review-r2 s06 s12 s18 s23
+        run: python -m tools.phone_review build/episodes/ep018-r4 build/review-r4 s05 s10 s14
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-steps
-          path: build/review-r2/part-*.mp4
+          path: build/review-r4/part-*.mp4
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-phone
-          path: build/review-r2/review.mp4
+          path: build/review-r4/review.mp4
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-master
-          path: build/episodes/ep018-r2/final.mp4
+          path: build/episodes/ep018-r4/final.mp4
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: ep17-delivery
           path: |
-            build/episodes/ep018-r2/*.json
-            build/episodes/ep018-r2/*.md
-            build/episodes/ep018-r2/*.ass
-            build/episodes/ep018-r2/cover.png
-            build/episodes/ep018-r2/final.mp4
-            build/episodes/ep018-r2/source-evidence/
+            build/episodes/ep018-r4/*.json
+            build/episodes/ep018-r4/*.md
+            build/episodes/ep018-r4/*.ass
+            build/episodes/ep018-r4/cover.png
+            build/episodes/ep018-r4/final.mp4
+            build/episodes/ep018-r4/source-evidence/
           if-no-files-found: error
           retention-days: 30

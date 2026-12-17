@@ -1,0 +1,97 @@
+{
+  "master_sha256": "6923a2933e04e846304ca9be4978f6fa46068040346e1522245db2338f202731",
+  "files": {
+    "review.mp4": {
+      "start": 0,
+      "end": 119.7,
+      "bytes": 3097052,
+      "sha256": "7890205d3692487ed7a56a25253ae4af540b97158771201d65196e53c6844d9c",
+      "frames": 2394
+    },
+    "part-1.mp4": {
+      "start": 0,
+      "end": 23.033333,
+      "bytes": 1153357,
+      "sha256": "28c16735269296551d6952de2887fe3d6f9ac6019ec432ffb5e1a5d485e797d8",
+      "frames": 691
+    },
+    "part-2.mp4": {
+      "start": 23.033333,
+      "end": 58.6,
+      "bytes": 1186773,
+      "sha256": "a68ad4f531f39a7b09d9a41266d796c0bf06ef03b4e29f1c7dbbe58a63ed08eb",
+      "frames": 1067
+    },
+    "part-3.mp4": {
+      "start": 58.6,
+      "end": 87.9,
+      "bytes": 1448864,
+      "sha256": "20a84695d896cd9f963053fb5050eb2a935ab36a91fd79ff5b6d121978339b38",
+      "frames": 879
+    },
+    "part-4.mp4": {
+      "start": 87.9,
+      "end": 119.7,
+      "bytes": 1926140,
+      "sha256": "61c3593d2074b0fcce902ad5de6cc17867d37671850fc5e09173864f243651c5",
+      "frames": 954
+    },
+    "720p.mp4": {
+      "start": 0,
+      "end": 119.7,
+      "bytes": 6063888,
+      "sha256": "cf2018d4d8a1fd2b1592c712890133dc9ec80e8481364ba6f4106f3ce1c1d84d",
+      "frames": 3591
+    }
+  },
+  "master_bytes": 27246133,
+  "duration": 119.7,
+  "mix": {
+    "final.mp4": {
+      "voice_correlation": 0.9648,
+      "home_theme_correlation_after_voice_subtraction": 0.5967,
+      "music_to_voice_dB_approx": -11.3
+    },
+    "720p.mp4": {
+      "voice_correlation": 0.9635,
+      "home_theme_correlation_after_voice_subtraction": 0.5867,
+      "music_to_voice_dB_approx": -11.1
+    },
+    "review.mp4": {
+      "voice_correlation": 0.9632,
+      "home_theme_correlation_after_voice_subtraction": 0.5946,
+      "music_to_voice_dB_approx": -11.1
+    }
+  },
+  "voice_segments": 17,
+  "max_abs_voice_lag_ms": 5.0,
+  "min_voice_correlation": 0.9334,
+  "music_sha256": "530502f6dd825d6fb5168454240d4ac3d68c63b701f6202b169c15c11a073896",
+  "technical": {
+    "exists_and_decodes": true,
+    "1920x1080": true,
+    "30fps": true,
+    "h264_yuv420p": true,
+    "aac_48k": true,
+    "duration_matches_brief": true,
+    "subtitles_in_bounds": true,
+    "subtitle_cues_do_not_overlap": true,
+    "action_labels_in_bounds": true,
+    "source_labels_in_bounds": true,
+    "audible_tts_signal": true,
+    "no_obvious_clipping": true,
+    "decoded_audio_duration_matches_timeline": true,
+    "requested_music_source_valid": true,
+    "sources_present_and_hash_match": true,
+    "document_sources_present_and_hash_match": true,
+    "no_long_black": true,
+    "no_unexpected_long_freeze": true,
+    "animated_diagrams_show_actual_motion": true
+  },
+  "structural": true,
+  "animated_diagrams": 6,
+  "tests": "132 passed, 6 warnings",
+  "environment": "local",
+  "human_review": "pending",
+  "published": false
+}
