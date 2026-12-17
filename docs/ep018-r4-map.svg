@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#101d2a"/>
+<g font-family="Noto Sans CJK SC" text-anchor="middle">
+<text x="800" y="68" font-size="48" font-weight="700" fill="#f0f4ef">怎么让 AI 想得开，又做得像同一个游戏？</text>
+<text x="800" y="120" font-size="25" font-weight="500" fill="#adbfce">《失序之钟》   /   ASTRA 6.3   /   关卡设计实验</text>
+<g id="branch-1">
+<path d="M491 263 V647 M491 451 H800" fill="none" stroke="#78ead0" stroke-width="3"/>
+<path d="M491 263 H449" fill="none" stroke="#78ead0" stroke-width="3"/>
+<circle cx="491" cy="263" r="7" fill="#78ead0"/>
+<text x="234" y="258" font-size="35" font-weight="700" fill="#78ead0">保留必要条件</text>
+<text x="234" y="306" font-size="28" font-weight="500" fill="#f0f4ef">出入口、尺寸、玩家能力</text>
+<path d="M491 455 H449" fill="none" stroke="#78ead0" stroke-width="3"/>
+<circle cx="491" cy="455" r="7" fill="#78ead0"/>
+<text x="234" y="450" font-size="35" font-weight="700" fill="#78ead0">隔离旧方案</text>
+<text x="234" y="498" font-size="28" font-weight="500" fill="#f0f4ef">不带旧地图和聊天记录</text>
+<path d="M491 647 H449" fill="none" stroke="#78ead0" stroke-width="3"/>
+<circle cx="491" cy="647" r="7" fill="#78ead0"/>
+<text x="234" y="642" font-size="35" font-weight="700" fill="#78ead0">同题四稿</text>
+<text x="234" y="690" font-size="28" font-weight="500" fill="#f0f4ef">每个助手设计一整间房</text>
+<rect x="492" y="360" width="178" height="58" rx="28" fill="#78ead0"/>
+<text x="581" y="400" font-size="28" font-weight="700" fill="#101d2a">01   发散</text>
+<text x="593" y="514" font-size="24" font-weight="500" fill="#78ead0">设计师独立构思</text>
+</g>
+<g id="branch-2">
+<path d="M1109 263 V647 M1109 451 H800" fill="none" stroke="#ffcd82" stroke-width="3"/>
+<path d="M1109 263 H1151" fill="none" stroke="#ffcd82" stroke-width="3"/>
+<circle cx="1109" cy="263" r="7" fill="#ffcd82"/>
+<text x="1366" y="258" font-size="35" font-weight="700" fill="#ffcd82">看区域节奏</text>
+<text x="1366" y="306" font-size="28" font-weight="500" fill="#f0f4ef">上一间刚玩过什么？</text>
+<path d="M1109 455 H1151" fill="none" stroke="#ffcd82" stroke-width="3"/>
+<circle cx="1109" cy="455" r="7" fill="#ffcd82"/>
+<text x="1366" y="450" font-size="35" font-weight="700" fill="#ffcd82">先看图，再读说明</text>
+<text x="1366" y="498" font-size="28" font-weight="500" fill="#f0f4ef">没提示时想往哪儿走？</text>
+<path d="M1109 647 H1151" fill="none" stroke="#ffcd82" stroke-width="3"/>
+<circle cx="1109" cy="647" r="7" fill="#ffcd82"/>
+<text x="1366" y="642" font-size="35" font-weight="700" fill="#ffcd82">回到游戏里验证</text>
+<text x="1366" y="690" font-size="28" font-weight="500" fill="#f0f4ef">补设定、试灰盒、再做美术</text>
+<rect x="930" y="360" width="178" height="58" rx="28" fill="#ffcd82"/>
+<text x="1019" y="400" font-size="28" font-weight="700" fill="#101d2a">02   收束</text>
+<text x="1007" y="514" font-size="24" font-weight="500" fill="#ffcd82">总监记住全区</text>
+</g>
+<rect x="693" y="381" width="214" height="138" rx="28" fill="#edf2ea"/>
+<text x="800" y="437" font-size="36" font-weight="700" fill="#101d2a">同一道题</text>
+<text x="800" y="484" font-size="26" font-weight="500" fill="#315264">分配上下文</text>
+<path d="M88 745 H1512" fill="none" stroke="#354a5a" stroke-width="2"/>
+<text x="800" y="825" font-size="36" font-weight="700" fill="#f0f4ef">P06    /    明明能直达出口，玩家为什么愿意绕远路？</text>
+</g></svg>
