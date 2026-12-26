@@ -1,0 +1,24 @@
+{
+  "name": "bilibili-publisher",
+  "version": "1.0.0",
+  "description": "扫码登录 B 站，查询稿件，上传已确认的成片，定时发布并核对活动话题。",
+  "author": {
+    "name": "Video Rush"
+  },
+  "repository": "https://github.com/zhipijun1996/video_rush",
+  "keywords": [
+    "bilibili",
+    "biliup",
+    "B站",
+    "投稿"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "B站投稿助手",
+    "shortDescription": "扫码、查稿、定时投稿与活动核验",
+    "defaultPrompt": [
+      "查看我最新的待发布稿件",
+      "把我确认的成片预约到北京时间今晚六点"
+    ]
+  }
+}

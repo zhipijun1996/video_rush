@@ -1,0 +1,10 @@
+{
+  "name": "video-rush",
+  "interface": {"displayName": "Video Rush"},
+  "plugins": [{
+    "name": "bilibili-publisher",
+    "source": {"source": "local", "path": "./plugins/bilibili-publisher"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
