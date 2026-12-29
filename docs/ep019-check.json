@@ -200,8 +200,8 @@
       ]
     },
     "bilibili.md": {
-      "sha256": "af77c7cead81ff419abc71bb463bb925a14442c7124652540581c07ac7f415e8",
-      "bytes": 1195
+      "sha256": "7d9939164906226b20da6afec65e3c4531e72a7da659b97a5b71ede5179763ed",
+      "bytes": 1632
     },
     "lite.mp4": {
       "sha256": "d9b437c4dda64e02ad919a8ffd52985ce0bcd2d9aecff3c440844b7c556909af",
@@ -218,19 +218,19 @@
       "video": "h264"
     },
     "delivery.zip": {
-      "sha256": "e66887ee388fd6947b79d00aecdd0de876a2c5a16efd140e8f5251f14cd539b4",
-      "bytes": 105063164
+      "sha256": "2f6732ed7a887266da552ef83bfe9e3000789bf3a52b932168ddedb33f432008",
+      "bytes": 105063514
     },
     "report.json": {
-      "sha256": "3ae613f62225ea6797383166e6fa26c35375ec6d246274c6ac7ac4a3203fc193",
-      "bytes": 7074
+      "sha256": "2a3e54c87c71248384bcd578958c7dcf27fa8117024cd037f36d00f0d17260a7",
+      "bytes": 7093
     },
     "script.md": {
       "sha256": "f29b65b8d7cec7e0f38ec2231ba90b0a208540a8c7f786c9cb9ef4b0694e84ae",
       "bytes": 1153
     },
     "delivery.json": {
-      "sha256": "8f6c88938b23205eca57e5fd88de5d1444ab778aa28ea15492a39e4f920c56cc",
+      "sha256": "0f365c917f09ce865a7787fb46dc1b0ce17fa6097c2c1e0db3e3db9ce3be1431",
       "bytes": 10555
     },
     "storyboard.jpg": {
@@ -246,7 +246,7 @@
     "passed": 146,
     "warnings": 6
   },
-  "publication": "private delivery only",
+  "publication": "Bilibili ep18, open for viewing per Creator Center. Contest eligibility is determined by the platform.",
   "audience_review": "pending",
-  "music": "User-provided project music for the game and playable demo. No independent commercial or promotional licence established. Review before public use. No separate music download."
+  "music": "On 2026-12-29 the creator confirmed generating both tracks with Gemini and authorized their use in this trailer on Bilibili. This declaration supplements the game asset record. No standalone redistribution rights inferred."
 }

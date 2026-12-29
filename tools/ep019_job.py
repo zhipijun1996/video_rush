@@ -118,15 +118,15 @@ def materials(job, clips, out):
     title = "枪口朝下，起飞！风铃平原实机预告"
     other = "这把枪最顺手的用法，居然是赶路！"
     suffix = f" | 【失序之钟】独游折腾记 ep{job['public_episode']}【B站AI创造公开赛】"
-    desc = """捡到一把枪，第一件事是朝脚下开火。
+    desc = """捡到一把枪，你会先打怪，还是先朝脚下开一枪？
 
-《失序之钟》的风铃平原做好了！这回想带你逛逛。
+《失序之钟》是我一个人用 Godot 和 AI 在做的类银河恶魔城游戏。我最喜欢那种一连串操作刚好接上、一口气跳过整段难关的爽感。于是，我把枪做成了赶路的工具。朝下开火，靠反冲跳上高台，半空中再接个钩索，落地之前还能拐个弯。
 
-桥上全是刺轮，往下跳，桥底居然也能走。要是听见小鸟在叫，先别急着赶路，看看它想去哪儿。
+这次带大家逛逛刚做好的风铃平原。走到 00:14 这座桥，你会贴着刺轮往上跳，还是干脆翻下去，看看桥底通到哪儿？
 
-不过，见到牧风者的时候，你还能从它头顶飞过去吗？
+想听听大家的建议！哪一段让你最想自己上手试试？有没有哪一跳看不清落脚点，或者落地后不知道该往哪走？欢迎在评论区带个时间戳，我挨个回去看。
 
-开发中试玩版实机录制。使用自动操作回放、分段剪辑和局部放大，部分镜头隐藏状态栏，含获得能力后重返旧区域的画面。AI 辅助开发和视频制作。配乐选用游戏中的 Where the Path Bends 和 Across the Wooden Sails。
+开发中试玩版实机录制，使用自动操作回放、分段剪辑和局部放大。部分镜头隐藏了状态栏，含获得新能力后回访的画面。游戏开发和视频制作使用了 AI。配乐《Where the Path Bends》和《Across the Wooden Sails》由我用 Gemini 生成。
 
 #B站AI创造公开赛# #失序之钟# #独立游戏# #类银河恶魔城# #Godot#"""
     require_public_copy(title, other, suffix, desc)
@@ -148,7 +148,7 @@ def materials(job, clips, out):
 
 游戏 / 单机游戏
 
-失序之钟、独立游戏、类银河恶魔城、平台跳跃、国产独立游戏、游戏开发、Godot、实机演示、B站AI创造公开赛
+B站AI创造公开赛、失序之钟、独立游戏、类银河恶魔城、平台跳跃、国产独立游戏、游戏开发、Godot、实机演示
 """
     (out / "bilibili.md").write_text(copy)
     (out / "phone-review.md").write_text("""# 手机审片清单
@@ -158,7 +158,7 @@ def materials(job, clips, out):
 - 铃声、雏鸟和枪声能否听清，战斗切入是否自然？
 - 最想亲手试哪一段？最后的游戏名字有足够时间看清吗？
 
-尚未代替本人审核。活动话题是投稿建议，报名、资格和配乐公开使用范围需在投稿前确认。
+手机观看感受留给本人和观众判断。作者已确认两首配乐由本人用 Gemini 生成，可用于本片的 B 站投稿。活动资格由平台判定。
 """)
 
 
@@ -208,7 +208,7 @@ def make_sources(job, snapshot, clips, prints, sounds, out):
     ]
     rights = {
         "footage": "Developer's own game, fresh native Godot recordings. No third-party gameplay.",
-        "score": "User-provided project music for the game and playable demo. No independent commercial or promotional licence established. Review before public use. No separate music download.",
+        "score": "On 2026-12-29 the creator confirmed generating both tracks with Gemini and authorized their use in this trailer on Bilibili. This declaration supplements the game asset record. No standalone redistribution rights inferred.",
         "air_chime": "Source ledger lists CC0-1.0. Production duplicates the plains A assets.",
         "gust": "Project-synthesized CC0-1.0 effect from rooms/plains/audio.",
         "fonts": {
@@ -282,7 +282,7 @@ def make_sources(job, snapshot, clips, prints, sounds, out):
             "Fresh automated excerpts in the production unified playtest, not a continuous human run.",
             "W / D / H use only official memory-session revisit flags. No physics edits.",
             "P15 replays the complete original route. The clock runs for 12 extra ticks after the scene is freed to release audio resources. Two full and two shortened Movie Maker takes with shutdown errors are excluded.",
-            "No claim about campaign release, public availability, rights clearance or human approval.",
+            "No claim about campaign release, playable build availability, independent legal review or audience response.",
         ],
     }
 
