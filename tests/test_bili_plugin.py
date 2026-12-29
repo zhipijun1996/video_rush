@@ -90,3 +90,41 @@ def test_readback(plan,plugin,monkeypatch,topic_id):
     args,=calls
     assert args[args.index('--dtime')+1]==str(plan['dtime'])
     assert json.loads(args[args.index('--extra-fields')+1])['topic_id']==10
+
+
+def test_account_bootstrap_is_portable(tmp_path):
+    import os
+    import re
+    import shutil
+    import subprocess
+
+    text = (SCRIPTS.parent / 'SKILL.md').read_text()
+    init = re.findall(r'```bash\n(.*?)\n```', text, flags=re.S)[0]
+    home = tmp_path / 'empty home'
+    repo = tmp_path / 'unrelated'
+    repo.mkdir()
+    src = tmp_path / 'package'
+    src.mkdir()
+    for name in ('bili.py', 'posting_policy.py'):
+        shutil.copyfile(SCRIPTS / name, src / name)
+    env = dict(os.environ, HOME=str(home), BILI_SCRIPTS=str(src))
+
+    def run():
+        return subprocess.run(['bash', '-ec', init], cwd=repo, env=env, text=True, capture_output=True)
+
+    first = run()
+    assert first.returncode == 0, first.stderr
+    script = Path(first.stdout.strip().removeprefix('BILI='))
+    assert script.is_relative_to(home) and script.read_bytes() == (src/'bili.py').read_bytes()
+    policy = script.with_name('posting_policy.py')
+    original = (src / policy.name).read_bytes()
+    (src / policy.name).write_bytes(b'invalid')
+    assert run().returncode == 0  # cached, no source access required
+    policy.write_bytes(b'corrupt')
+    failed = run()
+    assert failed.returncode and 'SHA-256 mismatch' in failed.stderr
+    assert policy.read_bytes() == b'corrupt'
+    (src / policy.name).write_bytes(original)
+    assert run().returncode == 0 and policy.read_bytes() == original
+    assert not list(repo.iterdir())
+    assert not (home / '.config/video-rush/bilibili/cookies.json').exists()

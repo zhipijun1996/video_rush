@@ -12,7 +12,9 @@ codex plugin add bilibili-publisher@video-rush
 codex plugin list --marketplace video-rush --json
 ```
 
-也可把第一行换成 `codex plugin marketplace add zhipijun1996/video_rush`。本地来源更新后重跑第二行。新会话可加载已启用的技能。云端宿主、插件目录、账号和本地 CLI 的安装范围可能不同。换环境后如果找不到插件，在 Video Rush 仓库重新安装，或直接执行 skills/bilibili-publish/SKILL.md 的说明。
+也可把第一行换成 `codex plugin marketplace add zhipijun1996/video_rush`。本地来源更新后重跑第二行。新会话可加载已启用的技能。云端宿主、插件目录、账号和本地 CLI 的安装范围可能不同。账号级技能请使用新版 `skills/bilibili-publish/SKILL.md` 替换同名技能的说明。只同步这一份文件也可以运行。更新本机插件不会写入账号。新会话须能读取新版技能，需有 Python 3.10+ 和外网，投稿预检还需要 ffprobe。
+
+自引导模式将两个脚本下载至用户目录 `~/.cache/video-rush/bilibili-publish/<commit>/`，逐个验证固定的 SHA-256，命中缓存直接复用。离线时可设置 `BILI_SCRIPTS` 指向随包的 scripts 绝对目录。换版时用已推送的脚本提交更新 SKILL.md 的 rev 和两个摘要，再运行 `pytest tests/test_bili_plugin.py`。首次登录或投稿缺少 biliup 时自动执行固定版本安装，需 Linux x86_64 或已提供兼容版本。新环境可能需要重新扫码。
 
 ## 登录与投稿
 

@@ -1,6 +1,6 @@
 {
   "name": "bilibili-publisher",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "扫码登录 B 站，查询稿件，上传已确认的成片，定时发布并核对活动话题。",
   "author": {
     "name": "Video Rush"
