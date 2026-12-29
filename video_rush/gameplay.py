@@ -119,7 +119,10 @@ def validate_gameplay(out,*,rehash_sources=True):
     audio=audio_metrics(movie);audio.pop('speech_identity',None);audio['source_type']='actual captured game AV, narration intentionally disabled'
     hashes=all(sha(out/s['delivered_recording'])==s['movie_sha256'] for s in sources['captures']) if rehash_sources else None
     checks=dict(full_decode=True,mp4=media['format']['format_name'].startswith('mov,mp4'),dimensions=[v['width'],v['height']]==[1920,1080],fps=v['avg_frame_rate']=='30/1',video_codec=v['codec_name']=='h264',pixel_format=v['pix_fmt']=='yuv420p',limited_range=v.get('color_range')=='tv',audio_codec=a['codec_name']=='aac',sample_rate=a['sample_rate']=='48000',duration=abs(total-expected)<.15,original_game_audio_audible=audio['audible_signal'],clipping=audio['clipped_fraction']<.0001,subtitle_bounds=all(0<=c['timeline_start']<c['timeline_end']<=total+.1 for c in timeline),source_hashes=hashes is not False,no_long_black=not black,no_unexplained_freeze=not freeze)
-    report=dict(mode='original_game_audio/no_narration',technical=dict(passed=all(checks.values()),checks=checks,media=media,audio=audio,black_intervals=black,freeze_starts=freeze),content=dict(status='source/coverage checked; human enjoyment and final phone listening unverified',independent_human_review='pending',random_clear=sources['random_route_complete'],limitations=sources['limitations']),movie_sha256=sha(movie))
+    report=dict(mode='original_game_audio/no_narration',technical=dict(passed=all(checks.values()),checks=checks,media=media,audio=audio,black_intervals=black,freeze_starts=freeze),content=dict(status='source/coverage checked; human enjoyment and final phone listening unverified',independent_human_review='pending',random_clear=sources.get('random_route_complete'),limitations=sources['limitations']),movie_sha256=sha(movie))
+    if sources.get('mode') == 'gameplay_trailer':
+        from .trailer import audit_trailer
+        audit_trailer(out,timeline,sources,report)
     write(out/'report.json',report)
     return report
 

@@ -1,0 +1,252 @@
+{
+  "edit": "ep019",
+  "public_episode": 18,
+  "game": "zhipijun1996/gunman-rush",
+  "pr": 180,
+  "revision": "241729e49a11493f5d35e446d8b66fd94f51d77c",
+  "snapshot": {
+    "commit": "241729e49a11493f5d35e446d8b66fd94f51d77c",
+    "tracked_files": 4506,
+    "production_tree": "5e2a944bef2958b763471cb4ae96e359efc393eb"
+  },
+  "survey": {
+    "routes": 26,
+    "ticks": 43889,
+    "sampled": 397,
+    "panoramas": 22,
+    "all_routes_match_full_reference": true
+  },
+  "native_captures": 14,
+  "captured_frames": 3048,
+  "rooms": [
+    "P01",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "P08",
+    "P10",
+    "P12",
+    "P15",
+    "P17",
+    "P18",
+    "P21",
+    "P22"
+  ],
+  "cuts": 20,
+  "hud_shown_for": [
+    "q22"
+  ],
+  "actual_actions": {
+    "checks": {
+      "gun_picked_up": true,
+      "first_shot_lifts_player": true,
+      "two_bridge_routes": true,
+      "treasure_reward": true,
+      "nest_and_reward": true,
+      "pulse_hits_bell": true,
+      "guardian_dodge": true,
+      "two_distinct_hooks": true,
+      "three_boss_phases": true,
+      "no_boss_defeat": true
+    },
+    "hook_targets": [
+      "ring_4",
+      "ring_5"
+    ],
+    "boss_hp_at_cut": 100.0
+  },
+  "auto_inputs": true,
+  "narration": false,
+  "technical": {
+    "checks": {
+      "full_decode": true,
+      "mp4": true,
+      "dimensions": true,
+      "fps": true,
+      "video_codec": true,
+      "pixel_format": true,
+      "limited_range": true,
+      "audio_codec": true,
+      "sample_rate": true,
+      "duration": true,
+      "original_game_audio_audible": true,
+      "clipping": true,
+      "subtitle_bounds": true,
+      "source_hashes": true,
+      "no_long_black": true,
+      "no_unexplained_freeze": true,
+      "video_pts": true,
+      "subtitle_file_bounds": true,
+      "scripted_cuts": true,
+      "exact_frame_count": true,
+      "same_decoded_frames": true,
+      "same_mix_length": true,
+      "track_sync": true,
+      "true_peak": true,
+      "loudness": true,
+      "source_evidence": true,
+      "picture_order": true,
+      "continuous_cut_list": true,
+      "cover": true
+    },
+    "audio": {
+      "integrated_lufs": -15.5,
+      "true_peak_dbtp": -1.96,
+      "range_lu": 5.5
+    },
+    "min_source_audio_correlation": 0.99692,
+    "decoded_picture_sequence": "f19b14ac1c1cf5c207ee863c7a9b4d6d7448684776e0a22caedd32a608431a0a",
+    "archive_files": 106,
+    "checksums_read_back": true,
+    "phone": {
+      "master_sha256": "239f0f7401b8d7fb4f3875575a28cd9a63e1c77d03b19902cf3cade22672144a",
+      "profile": "540p-x264-2pass-aac96-v1",
+      "bytes": 7558229,
+      "sha256": "a30dee7bf7e38cddf627fec57d4b4ae5d72f833822370ad9a8fb50a63f9afce0",
+      "frames": 2062,
+      "duration": 68.73333333333333,
+      "full_av_decode": true
+    },
+    "phone_compare": {
+      "sha256": "a30dee7bf7e38cddf627fec57d4b4ae5d72f833822370ad9a8fb50a63f9afce0",
+      "all_frames_compared": 2062,
+      "avg_downscaled_master_ssim": 0.95671,
+      "p01_ssim": 0.929482,
+      "min_zero_lag_audio_correlation": 0.97586,
+      "meters": {
+        "integrated_lufs": -15.53,
+        "true_peak_dbtp": -1.99,
+        "range_lu": 5.5
+      },
+      "faststart": {
+        "final.mp4": true,
+        "phone.mp4": true
+      }
+    },
+    "optional_low_bandwidth": {
+      "master_sha256": "239f0f7401b8d7fb4f3875575a28cd9a63e1c77d03b19902cf3cade22672144a",
+      "lite_sha256": "d9b437c4dda64e02ad919a8ffd52985ce0bcd2d9aecff3c440844b7c556909af",
+      "bytes": 3886065,
+      "frames": 2062,
+      "full_decode": true,
+      "audio_correlation": 0.979924
+    }
+  },
+  "retries": {
+    "mux": "The first assembly lost one 90 kHz tick due to duration truncation. Its fps check failed. Remuxed on quantized absolute boundaries. All 2062 presentation timestamps are exact.",
+    "q15": "Excluded two full Movie Maker takes and two shortened diagnostics due to resource cleanup at shutdown. A verbose run identified land_0.wav. A 12-tick audio drain after scene teardown retains the exact complete 1238-tick replay. Cut is [4,156).",
+    "reference_sha256": "70d5886dd80603deb611f5aa651c93af812b123e087cba6364165a6655e7168e"
+  },
+  "media": {
+    "final.mp4": {
+      "sha256": "239f0f7401b8d7fb4f3875575a28cd9a63e1c77d03b19902cf3cade22672144a",
+      "bytes": 91462446,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30/1",
+      "frames": 2062,
+      "seconds": 68.733333,
+      "sound": "aac",
+      "audio_hz": 48000,
+      "video": "h264"
+    },
+    "phone.mp4": {
+      "sha256": "a30dee7bf7e38cddf627fec57d4b4ae5d72f833822370ad9a8fb50a63f9afce0",
+      "bytes": 7558229,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": "30/1",
+      "frames": 2062,
+      "seconds": 68.733333,
+      "sound": "aac",
+      "audio_hz": 48000,
+      "video": "h264"
+    },
+    "cover.png": {
+      "sha256": "5875d5a243ba67d2aab7269ac59dd83c2effbc40a5ab96ccc0b92d8f653b1e76",
+      "bytes": 2208940,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "cover.jpg": {
+      "sha256": "3ec01e061ea7f663aa5fb2eecc5c6bb4ccae48f9aee9a8af6b2ebc9da924422c",
+      "bytes": 725308,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "poster.jpg": {
+      "sha256": "27209fb432e93367d1db5159363fb24674a5faf9c45b1d3ae27ab79d04c8571f",
+      "bytes": 598006,
+      "resolution": [
+        1080,
+        1440
+      ]
+    },
+    "cover-sunrise.png": {
+      "sha256": "ad729efbc4fdb193e670e53d790a8a7c3e0309da6793d5223cd962856a476908",
+      "bytes": 1427002,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "bilibili.md": {
+      "sha256": "af77c7cead81ff419abc71bb463bb925a14442c7124652540581c07ac7f415e8",
+      "bytes": 1195
+    },
+    "lite.mp4": {
+      "sha256": "d9b437c4dda64e02ad919a8ffd52985ce0bcd2d9aecff3c440844b7c556909af",
+      "bytes": 3886065,
+      "resolution": [
+        640,
+        360
+      ],
+      "fps": "30/1",
+      "frames": 2062,
+      "seconds": 68.733333,
+      "sound": "aac",
+      "audio_hz": 48000,
+      "video": "h264"
+    },
+    "delivery.zip": {
+      "sha256": "e66887ee388fd6947b79d00aecdd0de876a2c5a16efd140e8f5251f14cd539b4",
+      "bytes": 105063164
+    },
+    "report.json": {
+      "sha256": "3ae613f62225ea6797383166e6fa26c35375ec6d246274c6ac7ac4a3203fc193",
+      "bytes": 7074
+    },
+    "script.md": {
+      "sha256": "f29b65b8d7cec7e0f38ec2231ba90b0a208540a8c7f786c9cb9ef4b0694e84ae",
+      "bytes": 1153
+    },
+    "delivery.json": {
+      "sha256": "8f6c88938b23205eca57e5fd88de5d1444ab778aa28ea15492a39e4f920c56cc",
+      "bytes": 10555
+    },
+    "storyboard.jpg": {
+      "sha256": "11570ab3f2ec2aba7148cf2d9eebc90cf8de6203532e1c46fc3848077933e752",
+      "bytes": 543033,
+      "resolution": [
+        1360,
+        1135
+      ]
+    }
+  },
+  "tests": {
+    "passed": 146,
+    "warnings": 6
+  },
+  "publication": "private delivery only",
+  "audience_review": "pending",
+  "music": "User-provided project music for the game and playable demo. No independent commercial or promotional licence established. Review before public use. No separate music download."
+}
